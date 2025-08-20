@@ -1,0 +1,643 @@
+<mxfile host="65bd71144e">
+    <diagram name="Page-1" id="lMOK9PZuigWOj7fSlSca">
+        <mxGraphModel dx="919" dy="577" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;p style=&quot;text-align:left;margin-left:0;margin-right:0;margin-top:0px;margin-bottom:0px;text-indent:0;vertical-align:top;direction:ltr;&quot;&gt;&lt;font style=&quot;font-size:8.47px;font-family:Calibri;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;&lt;b&gt;appspii-dev-002&lt;br/&gt;&lt;/b&gt;&lt;/font&gt;&lt;/p&gt;&lt;/div&gt;" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-1">
+                    <mxCell style="verticalAlign=top;align=left;overflow=width;vsdxID=1000;fillColor=#fffbec;gradientColor=none;shape=stencil(nZBLDsIwEENPM1sUJnCCUi7ACSISyIiQVGn4np60BqnqgkV3Y/tZI5l003vTOWLVl5wu7iG2eNI7YpboXZZSL9It6eaUsjvndIsWujOVZDU6zqKzHmhWJh8P8nbweLXdwEbvmu7DvydShej17SvoPdAgcYL+wkXwH3QhOHtfj3ERbCUhYNBpPl+wWlhftx8=);strokeColor=#0070c0;points=[];labelBackgroundColor=none;rounded=1;html=1;whiteSpace=wrap;" parent="1" vertex="1">
+                        <mxGeometry x="85" y="40" width="576" height="392" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;p style=&quot;text-align:left;margin-left:0;margin-right:0;margin-top:0px;margin-bottom:0px;text-indent:0;vertical-align:bottom;direction:ltr;&quot;&gt;&lt;font style=&quot;font-size:8.47px;font-family:Calibri;color:#000000;direction:ltr;letter-spacing:0px;line-height:100%;opacity:1&quot;&gt;&lt;b&gt;vnet-cus-&lt;/b&gt;&lt;/font&gt;&lt;font style=&quot;font-size:8.47px;font-family:Themed;color:#000000;direction:ltr;letter-spacing:0px;line-height:100%;opacity:1&quot;&gt;&lt;b&gt;appspii-dev-002&lt;/b&gt;&lt;/font&gt;&lt;font style=&quot;font-size:14.11px;font-family:Themed;color:#000000;direction:ltr;letter-spacing:0px;line-height:100%;opacity:1&quot;&gt;&lt;b&gt;&lt;br/&gt;&lt;/b&gt;&lt;/font&gt;&lt;/p&gt;&lt;/div&gt;" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-2">
+                    <mxCell style="verticalAlign=bottom;align=left;overflow=width;vsdxID=1001;fillColor=#FFFFFF;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);dashed=1;strokeColor=#0070c0;spacingRight=4;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="1" vertex="1">
+                        <mxGeometry x="103" y="59" width="380" height="354" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <UserObject label="" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-3">
+                    <mxCell style="vsdxID=1002;fillColor=none;gradientColor=none;strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="1" vertex="1">
+                        <mxGeometry x="80" y="53" width="11" height="19" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-4" style="vsdxID=1003;fillColor=#ffd70f;gradientColor=#fea11b;shape=stencil(vVfLUsMwDPyaHKuJH/LjDOU/MpC2GULTcQOUv8fFTYPsxDDQyc2x5ZV2JctxIe6Ou+pQF7w89q57rt+bp35XiPuC82a/q13T+1Eh1oW423Su3rrudf8Uvg/V2fI8eunezginsM9KUOdNvPwIE8KCZF8zD8G+co9+1V3smQEZ7N1lA2MgTZiaw+QC2GXmtKpOzXHlur7qm24f1suw1lZuW6+8v9WmrbZk6fhe14dk+hJh2+xzjEbvk/aKg5VUAhAqq4DgqQSCSCAUWDMNuoAEGe+T9ghC5CVLJECbSKCIAgnmWFhLKMCJb1RQ4jwfvKbPjXpZmlAByCimuTK8ER+W4ZO4N2Yo20lKCriKKUWMELglkJaBXixDUgOtD2uBz/OJmg4HSdng2GJivAXIKAmGxVrS9Pxzg/bni/IzGpSeF4ynXQokEs0mMBFwsS6lFGhN3fMhxBlKqGNKtOlMQJbAblsGmVOaCqo1lJmq/lOStAS72DH1iiL17uPJ9B0+mI+EMMkRRVT21ldjPkWG3vY+ntJmU8SSFMk4RTGmuF7AizQfSxs52qFmfrvBQEazn/8R6T8l+jNH9fDwYl5iVl67+aCxrxF6DLxLpEEwH9UfNWa/KJs0xDjC6AaSFqyaZr1AXf+suR+Mj4BN07bhDfF9PX40+Knw4BDrTw==);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-3" vertex="1">
+                    <mxGeometry width="11" height="19" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-5" style="vsdxID=1004;fillColor=#ff9300;gradientColor=none;fillOpacity=75;strokeOpacity=75;shape=stencil(vZTBbsMgDIafhmMQgWQN5657D9SSBJWFyGFr9/YlM1JLGlT1kpuxf9v6MIaI/dSrURPOJg/urC/m5HsiPgnnZug1GB8sIg5E7FsHugP3M5zwPKpZOVvf7neucMU8Xs0pnP3hUUrayH/PF6qtGd5QKziGKER1JalsMAFiRk1LdERJyVhasaYfUVCoq5kKcF554wYMR7FV0OkiNCtaq7okNF20Hp/cqzDL3hXd8TxMXS1J6hRl1yTVGOV8K5Jc63UQRln5NJWUJXMxG6BknsM6iaBSvphK9sVuwPJqW4JxX8vWWItb/RhfrnFw4RcgDjc=);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-3" vertex="1">
+                    <mxGeometry x="4" y="11" height="5" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-6" style="vsdxID=1005;fillColor=#ff9300;gradientColor=none;fillOpacity=75;strokeOpacity=75;shape=stencil(vVPLDoMgEPwajhoLatqztf9BKiopFbPQav++WEh90KaJTbwtu7PMzsIgkqmatgzhSGmQF9bxQteIHBHGvKkZcG0iRHJEslICq0DemsKeWzogh+gq78MNve2Lhg4cPewpIWGKX5mTBVM4myo4cBLGqcWDa4jTkOxtysM4yC5yHH1Ae64CkJpqLpsZv6BQscCwBaWg1aykOsZaL+3mE7yZiDnEYRJ/JF8t5z29t6EN9CzJx/FW6/FXtNnreD/jz6f5tpsNpPxwjQlGv5VcCGvXaX3pT5Oy3ib5Ew==);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-3" vertex="1">
+                    <mxGeometry x="2" y="5" width="6" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-7" style="vsdxID=1006;fillColor=#ff9300;gradientColor=none;fillOpacity=75;strokeOpacity=75;shape=stencil(vVPLDoMgEPwajhoLatqztf9BKiopFbPQav++WEh90KaJTbwtu7PMzsIgkqmatgzhSGmQF9bxQteIHBHGvKkZcG0iRHJEslICq0DemsKeWzogh+gq78MNve2Lhg4cPewpIWGKX5mTBVM4myo4cBLGqcWDa4jTkOxtysM4yC5yHH1Ae64CkJpqLpsZv6BQscCwBaWg1aykOsZaL+3mE7yZiDnEYRJ/JF8t5z29t6EN9CzJx/FW6/FXtNnreD/jz6f5tpsNpPxwjQlGv5VcCGvXaX3pT5Oy3ib5Ew==);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-3" vertex="1">
+                    <mxGeometry x="2" y="6" width="6" as="geometry"/>
+                </mxCell>
+                <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;p style=&quot;text-align:right;margin-left:0;margin-right:0;margin-top:0px;margin-bottom:0px;text-indent:0;vertical-align:bottom;direction:ltr;&quot;&gt;&lt;font style=&quot;font-size:8.47px;font-family:Calibri;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;&lt;b&gt;sn-cus-usbamcoe-dev-01&lt;/b&gt;&lt;/font&gt;&lt;font style=&quot;font-size:8.47px;font-family:Themed;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;&lt;br/&gt;&lt;/font&gt;&lt;/p&gt;&lt;/div&gt;" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-8">
+                    <mxCell style="verticalAlign=bottom;align=right;overflow=width;vsdxID=1007;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);dashed=1;dashPattern=1.00 2.00;strokeColor=#0070c0;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="1" vertex="1">
+                        <mxGeometry x="121" y="136" width="167" height="252" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;p style=&quot;text-align:right;margin-left:0;margin-right:0;margin-top:0px;margin-bottom:0px;text-indent:0;vertical-align:bottom;direction:ltr;&quot;&gt;&lt;font style=&quot;font-size:8.47px;font-family:Calibri;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;&lt;b&gt;sn-cus-privatelinks-dev-001&lt;br/&gt;&lt;/b&gt;&lt;/font&gt;&lt;/p&gt;&lt;/div&gt;" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-9">
+                    <mxCell style="verticalAlign=bottom;align=right;overflow=width;vsdxID=1054;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);dashed=1;dashPattern=1.00 2.00;strokeColor=#0070c0;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="1" vertex="1">
+                        <mxGeometry x="322" y="136" width="142" height="252" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <UserObject label="" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-10">
+                    <mxCell style="vsdxID=1055;fillColor=none;gradientColor=none;strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="1" vertex="1">
+                        <mxGeometry x="315" y="148" width="15" height="19" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-11" style="vsdxID=1056;fillColor=#0078d4;gradientColor=none;shape=stencil(vVTbcoMgEP0aH90BVlGf0+Q/mIQkTK06aBr798WCI0sm6VP7hmcvZzkHN8PdeFWDzgQbJ9u/67s5TdcM3zIhTHfV1kzulOE+w925t/pi+1t38t+DWjKX00f/uXSYfR1nbKkR7Mt/FxJk9YMcfPrxZn0+TwsCUCGUvoLNwkOSgZAhK0BNCaIIWeihkoPEkBWgpgEpYnZljy5sw7AInPsCG8YVUK5dw/w1YEVutPVkc65mM+a2n9Rk+s7Hw3VaZS86d3z5uVUXEhrvWg8RzF/pgw1UBVUovrsgnVd1Yg2RZuATX1rTRTZSE3kBWLyUER9klERGBCZpSw5V/Y8qIjQVVdFNsLq/qigk1EiVZMkbS2Rkr0idCzwhZZRQSmAJYTzW+oolNAXl3eR75oh4cKQkjqQ/6ubxnxhCn9evW8Idtg1zNm3rF1QcTzeSg/w2w/03);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-10" vertex="1">
+                    <mxGeometry width="15" height="19" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-12" style="vsdxID=1057;fillColor=#6bb9f2;gradientColor=none;shape=stencil(vVTLcsIwDPyaHKORrcTBZwr/4QEDnqYJ44SS/n2d2pTIHeipvTmrx8q7jgpaDydztoXEYfT9q726/Xgq6KWQ0nUn690YTgVtClofem+Pvr90+/h9NnPmfHrr3+cOU6wTiHONxI/4XSlQzReyjem7i4/5Ii9IQENQxwqcZIQUAqWkhOgaRJ2SKEK1AHXLSpDWNyiRG78LYZ9mJRCJyKdpJajUNE2/AmrYfe4tcSrN5IbS96MZXd/FeLpMa/zRloGuPLTmyELD1drzAhbP1CENDZcn3Fxm8iDXZikg8Qx6YErruoWH3EFRwXMNRa5hXTMRCbDiHQU06h81JNDERQwToOYiSgUrwYXE7IFlKuIz0mCC0JwUOaFSgA0nXI51e8IKtOK8d/keOfLDkIoZkv+j3w7/iR38bf26H8LhvlsOrm3jalrG810UoLjHaPMJ);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-10" vertex="1">
+                    <mxGeometry width="14" height="17" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-13" style="vsdxID=1058;fillColor=#5ea0ef;gradientColor=#0078d4;shape=stencil(vVTbcoMgEP0aH90BFlSe0/Q/mASVqdUMmsb8fbFgI3ZippfpG+weOHvYwya462t10gkj/WC7F30xx6FO8ClhzLS1tmZwqwT3Ce7KzurKduf26PcnNSGn1Wv3Nt0w+nNcQpFNpxi5+oggH9tnj25Mu4mOwIez9XdTn8wRSBHgdIknI/PbTICcLwwhSoHIgEIfkhmEyBU/QXm2pFb24NI21IlAA68NdTIINAEhJUgeKaEccMakajR9artBDaZro8obZSudOrq0bFQVpfqL1qdFmN5/yK/0PIMcNxTxWfBNUgH8gSZB/kvQIx/9xnVkA7m2HAOZx47LBSDGrkP3UCx2nRTARew6XgDD2HbuhTN+v0mOXKxtx2nUI6dcxMop+dsmfev7zuQ/6qlb3MZKaZrGT6Vlfj2GXMiPMNy/Aw==);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-10" vertex="1">
+                    <mxGeometry width="14" height="17" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-14" style="vsdxID=1059;fillColor=#50e6ff;gradientColor=none;shape=stencil(vZPBbsIwDIafJsdajU0bembwHhGkbbSuqdIwytsvJZZoETDtspv9+7OTX3EE7cZWD0ZgPgbvPs3FnkIr6EMg2r413oYYCdoL2tXOm8a7c39K+aBnco6+3Pc8YUp9BahybsL8mgQkKPCmHBJ/PPvUIBNQKlAbbmEJEeQ2SRPyXIKNYoqlnAlKqcxZuNKyzqd2tl/c8s6u86dwDlK+o7U/xppnWiFUfHfPfFFBwRNejayivYKRTE92zLwLOljXr7x22jcmiwdmdaebVWm8GDMsZPkHQ7gFRa8tlUDVgyPAtaE3z/4Phn5fuhjcN7a2XZcWfll/3PAopd9B+x8=);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-10" vertex="1">
+                    <mxGeometry width="7" height="8" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-15" style="vsdxID=1060;fillColor=#50e6ff;gradientColor=none;shape=stencil(nZLbDsIgDIafhssRBpvKtYf3IBvbiDiWDk9vL0trdJpo9K79+0H/tGVqPXZmsEyKMULY27OrY8fUhknp+s6CiyliasvUuglgWwjHvsZ8MBM5RYdwmn644LtciOmNFFfMMdsh6l3/hP4J3jv8jhqoUg0ILfkKYSC64EuFChGSL1az/7TmcklIZi5uzCBEE13oZ929gdZmqVvWeNPOSuPZ2uFNJn/VEXCUOdnXXBdkgCQtuM7JgSSp4KIkiqRS8MXdp3rdi/o67487TMFj943zHk/nuf56K0nCO1PbGw==);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-10" vertex="1">
+                    <mxGeometry x="7" y="9" width="7" height="8" as="geometry"/>
+                </mxCell>
+                <UserObject label="" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-16">
+                    <mxCell style="vsdxID=1061;fillColor=none;gradientColor=none;strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="1" vertex="1">
+                        <mxGeometry x="113" y="147" width="15" height="19" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-17" style="vsdxID=1062;fillColor=#0078d4;gradientColor=none;shape=stencil(vVTbcoMgEP0aH90BVlGf0+Q/mIQkTK06aBr798WCI0sm6VP7hmcvZzkHN8PdeFWDzgQbJ9u/67s5TdcM3zIhTHfV1kzulOE+w925t/pi+1t38t+DWjKX00f/uXSYfR1nbKkR7Mt/FxJk9YMcfPrxZn0+TwsCUCGUvoLNwkOSgZAhK0BNCaIIWeihkoPEkBWgpgEpYnZljy5sw7AInPsCG8YVUK5dw/w1YEVutPVkc65mM+a2n9Rk+s7Hw3VaZS86d3z5uVUXEhrvWg8RzF/pgw1UBVUovrsgnVd1Yg2RZuATX1rTRTZSE3kBWLyUER9klERGBCZpSw5V/Y8qIjQVVdFNsLq/qigk1EiVZMkbS2Rkr0idCzwhZZRQSmAJYTzW+oolNAXl3eR75oh4cKQkjqQ/6ubxnxhCn9evW8Idtg1zNm3rF1QcTzeSg/w2w/03);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-16" vertex="1">
+                    <mxGeometry width="15" height="19" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-18" style="vsdxID=1063;fillColor=#6bb9f2;gradientColor=none;shape=stencil(vVTLcsIwDPyaHKORrcTBZwr/4QEDnqYJ44SS/n2d2pTIHeipvTmrx8q7jgpaDydztoXEYfT9q726/Xgq6KWQ0nUn690YTgVtClofem+Pvr90+/h9NnPmfHrr3+cOU6wTiHONxI/4XSlQzReyjem7i4/5Ii9IQENQxwqcZIQUAqWkhOgaRJ2SKEK1AHXLSpDWNyiRG78LYZ9mJRCJyKdpJajUNE2/AmrYfe4tcSrN5IbS96MZXd/FeLpMa/zRloGuPLTmyELD1drzAhbP1CENDZcn3Fxm8iDXZikg8Qx6YErruoWH3EFRwXMNRa5hXTMRCbDiHQU06h81JNDERQwToOYiSgUrwYXE7IFlKuIz0mCC0JwUOaFSgA0nXI51e8IKtOK8d/keOfLDkIoZkv+j3w7/iR38bf26H8LhvlsOrm3jalrG810UoLjHaPMJ);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-16" vertex="1">
+                    <mxGeometry width="14" height="17" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-19" style="vsdxID=1064;fillColor=#5ea0ef;gradientColor=#0078d4;shape=stencil(vVTbcoMgEP0aH90BFlSe0/Q/mASVqdUMmsb8fbFgI3ZippfpG+weOHvYwya462t10gkj/WC7F30xx6FO8ClhzLS1tmZwqwT3Ce7KzurKduf26PcnNSGn1Wv3Nt0w+nNcQpFNpxi5+oggH9tnj25Mu4mOwIez9XdTn8wRSBHgdIknI/PbTICcLwwhSoHIgEIfkhmEyBU/QXm2pFb24NI21IlAA68NdTIINAEhJUgeKaEccMakajR9artBDaZro8obZSudOrq0bFQVpfqL1qdFmN5/yK/0PIMcNxTxWfBNUgH8gSZB/kvQIx/9xnVkA7m2HAOZx47LBSDGrkP3UCx2nRTARew6XgDD2HbuhTN+v0mOXKxtx2nUI6dcxMop+dsmfev7zuQ/6qlb3MZKaZrGT6Vlfj2GXMiPMNy/Aw==);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-16" vertex="1">
+                    <mxGeometry width="14" height="17" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-20" style="vsdxID=1065;fillColor=#50e6ff;gradientColor=none;shape=stencil(vZPBbsIwDIafJsdajU0bembwHhGkbbSuqdIwytsvJZZoETDtspv9+7OTX3EE7cZWD0ZgPgbvPs3FnkIr6EMg2r413oYYCdoL2tXOm8a7c39K+aBnco6+3Pc8YUp9BahybsL8mgQkKPCmHBJ/PPvUIBNQKlAbbmEJEeQ2SRPyXIKNYoqlnAlKqcxZuNKyzqd2tl/c8s6u86dwDlK+o7U/xppnWiFUfHfPfFFBwRNejayivYKRTE92zLwLOljXr7x22jcmiwdmdaebVWm8GDMsZPkHQ7gFRa8tlUDVgyPAtaE3z/4Phn5fuhjcN7a2XZcWfll/3PAopd9B+x8=);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-16" vertex="1">
+                    <mxGeometry width="7" height="8" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-21" style="vsdxID=1066;fillColor=#50e6ff;gradientColor=none;shape=stencil(nZLbDsIgDIafhssRBpvKtYf3IBvbiDiWDk9vL0trdJpo9K79+0H/tGVqPXZmsEyKMULY27OrY8fUhknp+s6CiyliasvUuglgWwjHvsZ8MBM5RYdwmn644LtciOmNFFfMMdsh6l3/hP4J3jv8jhqoUg0ILfkKYSC64EuFChGSL1az/7TmcklIZi5uzCBEE13oZ929gdZmqVvWeNPOSuPZ2uFNJn/VEXCUOdnXXBdkgCQtuM7JgSSp4KIkiqRS8MXdp3rdi/o67487TMFj943zHk/nuf56K0nCO1PbGw==);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-16" vertex="1">
+                    <mxGeometry x="7" y="9" width="7" height="8" as="geometry"/>
+                </mxCell>
+                <UserObject label="" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-22">
+                    <mxCell style="vsdxID=1067;fillColor=none;gradientColor=none;points=[];labelBackgroundColor=none;rounded=0;strokeColor=none;html=1;whiteSpace=wrap;" parent="1" vertex="1">
+                        <mxGeometry x="128" y="382" width="19" height="12" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-23" style="vsdxID=1068;fillColor=#ffffff;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=#ffffff;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-22" vertex="1">
+                    <mxGeometry x="2" y="4" width="15" height="3" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-24" style="vsdxID=1069;fillColor=none;gradientColor=none;points=[];labelBackgroundColor=none;rounded=0;strokeColor=none;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-22" vertex="1">
+                    <mxGeometry width="19" height="12" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-25" style="vsdxID=1070;fillColor=#86d633;gradientColor=#5e9624;shape=stencil(vVHLDsIgEPwajiQI6RfU+h8bu22JCGRB2/69kG1iazx58DazM/vIjjBtmiCi0CplCjecbZ8nYc5Ca+snJJsLEqYTph0C4Ujh4XvmEaqzont41gkL96naodXKrGF6YSfQtUi0OXXDVlqPfJNP6usotUhYbJIUMmQb/GGrAxpRljVycDBuc1hKM2LclX8/7H9nFfB+82Cd45T2+mcspcSRmu4F);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-24" vertex="1">
+                    <mxGeometry x="8" y="4" width="2" height="2" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-26" style="vsdxID=1071;rotation=135;fillColor=#50e6ff;gradientColor=none;shape=stencil(vVPLbsMgEPwajl7x8ItzmvwHarCNSo21Jo/+fXFBiW3FSS/tbZmd2dEAS8Ru7NSgCaejR/ehL+boOyLeCOem7zQaHyoi9kTsGoe6RXfqj/E8qIk5VZ/uPE24Rl1ZQSUnFadfEclrYMUPcogCa/qZQHLg7LlA4XvoYhIEgzryMQkYyIQkCqN0MbGgwERiZOpqxgydV964PvYT2ypsdRbcssaqdtEaL1oPM5htB1qbyxKo2I7DCihWeQTIapGnziHni6E3k7/PU9KHzr/h3u996yXli5d89p3+I/vr3xyK+y40xtq4SvP+encCFPdO7L8B);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-24" vertex="1">
+                    <mxGeometry x="5" y="2" width="4" height="17" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-27" style="vsdxID=1072;rotation=45;fillColor=#1490df;gradientColor=none;shape=stencil(vVPLcsMgDPwajtbwMCY+p+l/MA22mVLjkWnj/n1xcSbGbdyecpNWu4hFiIjj2OnBEE7HgP7VXOw5dEQ8Ec5t3xm0IUZEnIg4Nh5Ni/69P6d80DNzjt78x3zClHSVAqFmFaefCeERkd/IcxI4268ENQfG9gUaX2IVF4GCQ534eBXAgSdkoTBKsxMFBbZcair0ZMcCfdDB+j7VF7bT2Joidisap9usNF6MGVYwu29o2/ya/0pWEni1R8+9MwlqY15CVWbmZQ1lPoG6BFE9yv7P9rfXvzPPv8a596ce4OgfXzoGt4VorHNpn9b17QJFKC2fOH0B);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-24" vertex="1">
+                    <mxGeometry x="1" y="-5" width="4" height="12" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-28" style="vsdxID=1073;rotation=45;fillColor=#50e6ff;gradientColor=none;shape=stencil(vVPLbsMgEPwajkY86hbOefwHarCNSo21Jo3994Wu25i0UdRKzW2Z2dnRrFgiN2NnBksEGyOEF3tyh9gRuSVCuL6z4GKqiNwRuWkC2BbCsT/gezC5M1ev4S1PmFCnGeUqqwSbEXlQlNcfyB4F3vVrweNNgYHnxMIikFQJ7If5E9FPiCwtnLFiYi0oXzRTZSY3VhCiiS70yC/d3kBrq+RWNd60BTWerB1WML8e6NJcK8rE9Tical7GSYgq4uQJupj55fH/cXTa3Y/ef07z7YecN3SPPL/+oLcFqTjfQ+O8x3Na85f3kyC8Pbl7Bw==);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-24" vertex="1">
+                    <mxGeometry x="5" y="-9" width="16" height="17" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-29" style="vsdxID=1074;rotation=135;fillColor=#1490df;gradientColor=none;shape=stencil(vVPRbsMgDPwaHmMBbpPw3LX/gVqSoLEQObRN/35kNF2yLZq0SX0zd2cfhzDDXd/ozjDJ+0D+1VztKTQMX5iUtm0M2RArhnuGu8qTqcmf21M6d3pUjtWbv4wThtSnNsBx7JL8lhBZAG4/kENqcLadNQjO/yNXBYhyLtd0jCxNclBJTtN4KGVCpguXIBYTHw5DpgfbZ+SDDta3ib1zTlNtsuiVVU7XC6q/GtPNYLEeRkng+Y/mfw3DQeQr7/OMPN/sUYJS64kQSrGMtIV8s4yEoIqVH/KMSL//51h8bkNlnUvLNOe/bk+E0ubh/h0=);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-24" vertex="1">
+                    <mxGeometry x="14" y="-7" width="16" height="12" as="geometry"/>
+                </mxCell>
+                <UserObject label="" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-30">
+                    <mxCell style="vsdxID=1075;fillColor=none;gradientColor=none;points=[];labelBackgroundColor=none;rounded=0;strokeColor=none;html=1;whiteSpace=wrap;" parent="1" vertex="1">
+                        <mxGeometry x="330" y="380" width="19" height="14" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-31" style="vsdxID=1076;fillColor=#ffffff;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=#ffffff;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-30" vertex="1">
+                    <mxGeometry x="2" y="5" width="15" height="3" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-32" style="vsdxID=1077;fillColor=none;gradientColor=none;points=[];labelBackgroundColor=none;rounded=0;strokeColor=none;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-30" vertex="1">
+                    <mxGeometry width="19" height="14" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-33" style="vsdxID=1078;fillColor=#86d633;gradientColor=#5e9624;shape=stencil(vVHLDsIgEPwajiQI6RfU+h8bu22JCGRB2/69kG1iazx58DazM/vIjjBtmiCi0CplCjecbZ8nYc5Ca+snJJsLEqYTph0C4Ujh4XvmEaqzont41gkL96naodXKrGF6YSfQtUi0OXXDVlqPfJNP6usotUhYbJIUMmQb/GGrAxpRljVycDBuc1hKM2LclX8/7H9nFfB+82Cd45T2+mcspcSRmu4F);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-32" vertex="1">
+                    <mxGeometry x="8" y="5" width="2" height="3" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-34" style="vsdxID=1079;rotation=135;fillColor=#50e6ff;gradientColor=none;shape=stencil(vVPLbsMgEPwajl7x8ItzmvwHarCNSo21Jo/+fXFBiW3FSS/tbZmd2dEAS8Ru7NSgCaejR/ehL+boOyLeCOem7zQaHyoi9kTsGoe6RXfqj/E8qIk5VZ/uPE24Rl1ZQSUnFadfEclrYMUPcogCa/qZQHLg7LlA4XvoYhIEgzryMQkYyIQkCqN0MbGgwERiZOpqxgydV964PvYT2ypsdRbcssaqdtEaL1oPM5htB1qbyxKo2I7DCihWeQTIapGnziHni6E3k7/PU9KHzr/h3u996yXli5d89p3+I/vr3xyK+y40xtq4SvP+encCFPdO7L8B);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-32" vertex="1">
+                    <mxGeometry x="5" y="2" width="4" height="18" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-35" style="vsdxID=1080;rotation=45;fillColor=#1490df;gradientColor=none;shape=stencil(vVPLcsMgDPwajtbwMCY+p+l/MA22mVLjkWnj/n1xcSbGbdyecpNWu4hFiIjj2OnBEE7HgP7VXOw5dEQ8Ec5t3xm0IUZEnIg4Nh5Ni/69P6d80DNzjt78x3zClHSVAqFmFaefCeERkd/IcxI4268ENQfG9gUaX2IVF4GCQ534eBXAgSdkoTBKsxMFBbZcair0ZMcCfdDB+j7VF7bT2Joidisap9usNF6MGVYwu29o2/ya/0pWEni1R8+9MwlqY15CVWbmZQ1lPoG6BFE9yv7P9rfXvzPPv8a596ce4OgfXzoGt4VorHNpn9b17QJFKC2fOH0B);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-32" vertex="1">
+                    <mxGeometry x="1" y="-5" width="4" height="13" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-36" style="vsdxID=1081;rotation=45;fillColor=#50e6ff;gradientColor=none;shape=stencil(vVPLbsMgEPwajkY86hbOefwHarCNSo21Jo3994Wu25i0UdRKzW2Z2dnRrFgiN2NnBksEGyOEF3tyh9gRuSVCuL6z4GKqiNwRuWkC2BbCsT/gezC5M1ev4S1PmFCnGeUqqwSbEXlQlNcfyB4F3vVrweNNgYHnxMIikFQJ7If5E9FPiCwtnLFiYi0oXzRTZSY3VhCiiS70yC/d3kBrq+RWNd60BTWerB1WML8e6NJcK8rE9Tical7GSYgq4uQJupj55fH/cXTa3Y/ef07z7YecN3SPPL/+oLcFqTjfQ+O8x3Na85f3kyC8Pbl7Bw==);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-32" vertex="1">
+                    <mxGeometry x="4" y="-9" width="17" height="18" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-37" style="vsdxID=1082;rotation=135;fillColor=#1490df;gradientColor=none;shape=stencil(vVPRbsMgDPwaHmMBbpPw3LX/gVqSoLEQObRN/35kNF2yLZq0SX0zd2cfhzDDXd/ozjDJ+0D+1VztKTQMX5iUtm0M2RArhnuGu8qTqcmf21M6d3pUjtWbv4wThtSnNsBx7JL8lhBZAG4/kENqcLadNQjO/yNXBYhyLtd0jCxNclBJTtN4KGVCpguXIBYTHw5DpgfbZ+SDDta3ib1zTlNtsuiVVU7XC6q/GtPNYLEeRkng+Y/mfw3DQeQr7/OMPN/sUYJS64kQSrGMtIV8s4yEoIqVH/KMSL//51h8bkNlnUvLNOe/bk+E0ubh/h0=);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-32" vertex="1">
+                    <mxGeometry x="13" y="-7" width="17" height="13" as="geometry"/>
+                </mxCell>
+                <UserObject label="" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-38">
+                    <mxCell style="vsdxID=1093;fillColor=none;gradientColor=none;strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="1" vertex="1">
+                        <mxGeometry x="384" y="176" width="19" height="17" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-39" style="vsdxID=1094;fillColor=#7a7a7a;gradientColor=none;shape=stencil(nZBRDoQgDERP03+WHsHFe5iISyOCQdT19kIaIxq//Jtp3zTpAFaTaUYNUkwx+F6v1EYD+AUpyRkdKCYFqACrzgf9C352LfuxyWRWg1/yhT/nRE5IsZWuZtCSK8CPeI0e/hF+jV7AJM4PO7KWCyr390bSiNtEtQM=);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-38" vertex="1">
+                    <mxGeometry x="8" y="1" width="1" height="7" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-40" style="vsdxID=1095;fillColor=#1490df;gradientColor=none;shape=stencil(lVJRDoIwDD3NPjGDgeg34j0WGbA4GSlT5u3dLIpICOGv7etr+9oSlnU1bwWJaGdAX0UvC1MTdiJRJJtagDTOIiwnLCs1iAr0vSnQb7nP9NZNP3wFi7yQUs+J6BP95LBLw3fkjOkcLg4F+4WTBAkwMvbI+NSMw118nFQdetiAW9kFoA03UjcTTHGoROC6BaXi1TAcQl0vRDsLD/Mp2Yj11otiwpmYJJ2IWV7QZjl0s5zV6zhjvGwplcLH+MX/P8GF8ItY/gI=);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-38" vertex="1">
+                    <mxGeometry x="8" width="2" height="2" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-41" style="vsdxID=1096;fillColor=#5ea0ef;gradientColor=#127fd9;shape=stencil(tVXRcsIgEPyaPOYGuEDg2dr/YCoq0zRxSFrTvy8pzsQTo1OnvpFjuduFnU2Bq35vD64QrB9C9+6OfjPsC3wphPDt3gU/xFWB6wJX2y64Xeg+2036PtgJOa0+uq+pw5jOKQTFp1OCfacK+/16TeDGt2dglHADa8Nb3AkzVtYJHE7oyoDRqXQCCQPSkI7GgDgdG0s7+r4M3WAH37XnE1ljw86VcWK5beyObPVH5w5Z+TpHDYJTjjLeR8bRVISjZqDMv3LkyxyFgEpRjshBKsIxexiuAfXzKFJb5B6axy9pkiLTpCqiKe+qI0Y9Jor/WZSUUJuF8VdF8RoYUlECwSARJSsQ1O989tvT/c4ViAsvxafQ9N6jcET6mow9j2Fupfrq8MWQ0fdCJu/JgD2YMQs+uqPoRmjGxRzNW980KdnP9y+jPJbSbwDXPw==);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-38" vertex="1">
+                    <mxGeometry x="4" y="9" width="6" height="4" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-42" style="vsdxID=1097;fillColor=#5ea0ef;gradientColor=#127fd9;shape=stencil(vVXRcsIgEPyaPOaG40iAZ2v/g6moTNPEIbHavy8psUoS7UxHfSN3x94usLmMFu3W7GzGWdv55t0e3KrbZvSSce7qrfWuC6uMlhkt1o23G9/s61X83pm+sl99NJ89wjHuKzUo3e/i7CtGGEj6CbzGeuPfQtIP9QJBY6z3w4ZCgh4ghiLJgDABVUCnktwcXZv7pjOda+qhZ8xVxm9sHhrm68psklR7sHZ3EcbrFEkCFiOKCAITikF3wROKqIHoWRw5B8VTjoRQyJSjAJ7ejUIo5eM4Vq6+eBpU/B7IpP01UXqiqVSJpikoqoeee6pJEHB1pf2sJiwnF8XPGCdUMTbR3TWxmxTF6L2Hm5BlSpFAFqnPH8dv+o7UTOt585aAYmReBiw17xQR2dPkBFeSmG3+f0Hhb6RTTHZvo99S9OcMCIvzAFm7qorz5zI/HjghFIcVLb8B);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-38" vertex="1">
+                    <mxGeometry x="7" y="11" width="6" height="4" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-43" style="vsdxID=1098;fillColor=#50e6ff;gradientColor=none;shape=stencil(vVPLcoQgEPwajk7xUITzZvMfVBaVihELSVb/PhBMVnZLc9vb2D09U83YiJ2mTo0aUTx5Z9/11Vx8h9gLotQMnXbGhwqxM2KnxjrdOvs5XNL3qGJnrD7sV5wwJ50UwGlUUbysCIGq/EFek6A3w1ZAgJW5QEBVbwXKvQXWrYISJEv9bvlF6nXC2iJKoGJnJp4LNZupcNYrb+yQeJy4XrlWF2Ff0fSqzajpqvW4gcm+JQoyfwKKoeL7jgjO/UjgJPPzMJCDlM9yQzDQOtuOD655e+fl7xb88Jqivr8mF5n7x5nxn3mW/YPte/3/BSAUt/g0pu9T+rb8fdwClKLKzt8=);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-38" vertex="1">
+                    <mxGeometry y="11" width="5" height="6" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-44" style="vsdxID=1099;fillColor=#1490df;gradientColor=none;shape=stencil(vVPLcsMgDPwajtYIgR+c0/Q/mAbbTF3jwaRx/764eKYmHae33MTuIrFCYuI093oyjHAO3r2bm72EnokXRmTH3ngbYsTEmYlT67zpvLuOl3Se9Kpcow/3uWZY0j2FIMr1FuFXQjhI/gO8Jv1gx72+gZIyvQKSe732b5H0m74ETNnQb3oJTQIOM/IKcHvTUujFzoV3QQfrxsRj4gbtO1PEckU76C6j5psx0w5+YIhz4DIvj3gsJ1C5WhEQHfvnCFjnDVBQlVkH/uSsY0vUsxrQCCD1cAJyRxLUnSEJdZV/6fFQPcHQ/yMdg999aO0wpHXa8/f7E6G0e+L8DQ==);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-38" vertex="1">
+                    <mxGeometry y="6" width="5" height="6" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-45" style="vsdxID=1100;fillColor=#50e6ff;gradientColor=none;shape=stencil(vVTLcoMwDPwaH9EYG/w4p+l/eBoDnrqYMU6T/H1NnbYYBtJTbmJ3JVk7Eogexk4NGhE8Bu/e9cWcQofoCyLE9J32JsQI0SOih8Z53Xp37k/pe1CTcoo+3OdU4ZrySqjElETwLQGyBCq/kdekV/4tsv6uryCR2N9+AE4S8luR8qyiiBJ6lxTqasbCu6CCcX3iceKs8q0uYreisarNqPGi9TCDy/n7rOn1v7pv6BfzP9ALCbzKEvC2WHLAefUI8G1zJciFuxJYmbm7LkkwsPpp9tbAZL4vAmqxty9ivTD5SAL4qiQTz5pop/uGnomVAXLHsYcHFoO/62yMtem45/zymiOU/gT0+AU=);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-38" vertex="1">
+                    <mxGeometry x="13" y="11" width="6" height="6" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-46" style="vsdxID=1101;fillColor=#1490df;gradientColor=none;shape=stencil(vZPLcsMgDEW/hqU1PGIb1mn6H0yDbabUeGSax98XF2dqkiHdZSd0rwQHEBH7edCTIZzOAf2nOdtjGIh4I5zbcTBoQ4yIOBCx7zyaHv33eEzrSS/OJfryp6XDJdWxBppmqeL0umZAyN/Ee/I7O278qgWW2VsJTb31a/yIKt76U6A8FeBaoWDdsNRScWA3S6Uvdq7QBx2sH5NOk+Y09qaK21Wd030mzWdjpk2alYGkBJXzU1p2M9iJ3F2DkmX8GpjI6XegeIb/0FIBa19FH98iv/t4mmc0lN3TyBym/J1eQPP/Z47B3yR01rk0SFv9fnJiKk2dOPwA);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-38" vertex="1">
+                    <mxGeometry x="13" y="7" width="5" height="6" as="geometry"/>
+                </mxCell>
+                <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:8.47px;font-family:Calibri;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;&lt;b&gt;pe-cus-usbamcoe-kv-dev-01&lt;br/&gt;&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-47">
+                    <mxCell style="verticalAlign=top;align=center;overflow=width;vsdxID=1102;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=none;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="1" vertex="1">
+                        <mxGeometry x="344" y="191" width="100" height="33" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;p style=&quot;text-align:right;margin-left:0;margin-right:0;margin-top:0px;margin-bottom:0px;text-indent:0;vertical-align:middle;direction:ltr;&quot;&gt;&lt;font style=&quot;font-size:8.47px;font-family:Calibri;color:#ea700d;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt; Network Tier 3&lt;br/&gt;&lt;/font&gt;&lt;/p&gt;&lt;/div&gt;" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-48">
+                    <mxCell style="verticalAlign=middle;align=right;overflow=width;vsdxID=1103;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=none;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="1" vertex="1">
+                        <mxGeometry x="215" y="139" width="73" height="20" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;p style=&quot;text-align:right;margin-left:0;margin-right:0;margin-top:0px;margin-bottom:0px;text-indent:0;vertical-align:middle;direction:ltr;&quot;&gt;&lt;font style=&quot;font-size:8.47px;font-family:Calibri;color:#ea700d;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt; Network Tier 3&lt;br/&gt;&lt;/font&gt;&lt;/p&gt;&lt;/div&gt;" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-49">
+                    <mxCell style="verticalAlign=middle;align=right;overflow=width;vsdxID=1104;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=none;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="1" vertex="1">
+                        <mxGeometry x="389" y="136" width="73" height="20" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <UserObject label="" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-50">
+                    <mxCell style="vsdxID=1105;fillColor=none;gradientColor=none;points=[];labelBackgroundColor=none;rounded=0;strokeColor=none;html=1;whiteSpace=wrap;" parent="1" vertex="1">
+                        <mxGeometry x="125" y="395" width="34" height="30" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-51" style="vsdxID=1106;fillColor=#ffffff;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=#ffffff;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-50" vertex="1">
+                    <mxGeometry x="3" y="17" width="15" height="3" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-52" style="vsdxID=1107;fillColor=none;gradientColor=none;strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-50" vertex="1">
+                    <mxGeometry width="34" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-53" style="vsdxID=1108;fillColor=#86d633;gradientColor=#5e9624;shape=stencil(vVHLDsIgEPwajiQI6RfU+h8bu22JCGRB2/69kG1iazx58DazM/vIjjBtmiCi0CplCjecbZ8nYc5Ca+snJJsLEqYTph0C4Ujh4XvmEaqzont41gkL96naodXKrGF6YSfQtUi0OXXDVlqPfJNP6usotUhYbJIUMmQb/GGrAxpRljVycDBuc1hKM2LclX8/7H9nFfB+82Cd45T2+mcspcSRmu4F);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-52" vertex="1">
+                    <mxGeometry x="14" y="17" width="2" height="2" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-54" style="vsdxID=1109;fillColor=#86d633;gradientColor=#5e9624;shape=stencil(vVHLDsIgEPwajiQI6RfU+h8bu22JCGRB2/69kG1iazx58DazM/vIjjBtmiCi0CplCjecbZ8nYc5Ca+snJJsLEqYTph0C4Ujh4XvmEaqzont41gkL96naodXKrGF6YSfQtUi0OXXDVlqPfJNP6usotUhYbJIUMmQb/GGrAxpRljVycDBuc1hKM2LclX8/7H9nFfB+82Cd45T2+mcspcSRmu4F);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-52" vertex="1">
+                    <mxGeometry x="10" y="17" width="2" height="2" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-55" style="vsdxID=1110;fillColor=#86d633;gradientColor=#5e9624;shape=stencil(vVHLDsIgEPwajiQI6RfU+h8bu22JCGRB2/69kG1iazx58DazM/vIjjBtmiCi0CplCjecbZ8nYc5Ca+snJJsLEqYTph0C4Ujh4XvmEaqzont41gkL96naodXKrGF6YSfQtUi0OXXDVlqPfJNP6usotUhYbJIUMmQb/GGrAxpRljVycDBuc1hKM2LclX8/7H9nFfB+82Cd45T2+mcspcSRmu4F);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-52" vertex="1">
+                    <mxGeometry x="6" y="17" width="2" height="2" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-56" style="vsdxID=1111;rotation=135;fillColor=#50e6ff;gradientColor=none;shape=stencil(vVPLbsMgEPwajl7x8ItzmvwHarCNSo21Jo/+fXFBiW3FSS/tbZmd2dEAS8Ru7NSgCaejR/ehL+boOyLeCOem7zQaHyoi9kTsGoe6RXfqj/E8qIk5VZ/uPE24Rl1ZQSUnFadfEclrYMUPcogCa/qZQHLg7LlA4XvoYhIEgzryMQkYyIQkCqN0MbGgwERiZOpqxgydV964PvYT2ypsdRbcssaqdtEaL1oPM5htB1qbyxKo2I7DCihWeQTIapGnziHni6E3k7/PU9KHzr/h3u996yXli5d89p3+I/vr3xyK+y40xtq4SvP+encCFPdO7L8B);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-52" vertex="1">
+                    <mxGeometry x="6" y="14" width="4" height="17" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-57" style="vsdxID=1112;rotation=45;fillColor=#1490df;gradientColor=none;shape=stencil(vVPLcsMgDPwajtbwMCY+p+l/MA22mVLjkWnj/n1xcSbGbdyecpNWu4hFiIjj2OnBEE7HgP7VXOw5dEQ8Ec5t3xm0IUZEnIg4Nh5Ni/69P6d80DNzjt78x3zClHSVAqFmFaefCeERkd/IcxI4268ENQfG9gUaX2IVF4GCQ534eBXAgSdkoTBKsxMFBbZcair0ZMcCfdDB+j7VF7bT2Joidisap9usNF6MGVYwu29o2/ya/0pWEni1R8+9MwlqY15CVWbmZQ1lPoG6BFE9yv7P9rfXvzPPv8a596ce4OgfXzoGt4VorHNpn9b17QJFKC2fOH0B);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-52" vertex="1">
+                    <mxGeometry x="3" y="7" width="4" height="12" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-58" style="vsdxID=1113;rotation=45;fillColor=#50e6ff;gradientColor=none;shape=stencil(vVPLbsMgEPwajkY86hbOefwHarCNSo21Jo3994Wu25i0UdRKzW2Z2dnRrFgiN2NnBksEGyOEF3tyh9gRuSVCuL6z4GKqiNwRuWkC2BbCsT/gezC5M1ev4S1PmFCnGeUqqwSbEXlQlNcfyB4F3vVrweNNgYHnxMIikFQJ7If5E9FPiCwtnLFiYi0oXzRTZSY3VhCiiS70yC/d3kBrq+RWNd60BTWerB1WML8e6NJcK8rE9Tical7GSYgq4uQJupj55fH/cXTa3Y/ef07z7YecN3SPPL/+oLcFqTjfQ+O8x3Na85f3kyC8Pbl7Bw==);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-52" vertex="1">
+                    <mxGeometry x="6" y="3" width="16" height="17" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-59" style="vsdxID=1114;rotation=135;fillColor=#1490df;gradientColor=none;shape=stencil(vVPRbsMgDPwaHmMBbpPw3LX/gVqSoLEQObRN/35kNF2yLZq0SX0zd2cfhzDDXd/ozjDJ+0D+1VztKTQMX5iUtm0M2RArhnuGu8qTqcmf21M6d3pUjtWbv4wThtSnNsBx7JL8lhBZAG4/kENqcLadNQjO/yNXBYhyLtd0jCxNclBJTtN4KGVCpguXIBYTHw5DpgfbZ+SDDta3ib1zTlNtsuiVVU7XC6q/GtPNYLEeRkng+Y/mfw3DQeQr7/OMPN/sUYJS64kQSrGMtIV8s4yEoIqVH/KMSL//51h8bkNlnUvLNOe/bk+E0ubh/h0=);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-52" vertex="1">
+                    <mxGeometry x="15" y="5" width="16" height="12" as="geometry"/>
+                </mxCell>
+                <UserObject label="" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-60">
+                    <mxCell style="vsdxID=1115;edgeStyle=none;startArrow=none;endArrow=classic;startSize=5;endSize=2;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;" parent="1" edge="1">
+                        <mxGeometry relative="1" as="geometry">
+                            <Array as="points"/>
+                            <mxPoint x="265" y="242" as="sourcePoint"/>
+                            <mxPoint x="385" y="187" as="targetPoint"/>
+                        </mxGeometry>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-61" value="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:8.47px;font-family:Calibri;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;HTTPS: 443&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" style="text;vsdxID=1115;edgeStyle=none;startArrow=none;endArrow=classic;startSize=5;endSize=2;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;align=center;overflow=width;fillColor=none;strokeColor=none;gradientColor=none;whiteSpace=wrap;;html=1;;rotation=335.1885624955011" parent="WWnUsWD_ju90Q3kVEC6I-60" vertex="1">
+                    <mxGeometry width="131.79" height="1" relative="1" as="geometry">
+                        <mxPoint x="-60.894999999999996" y="-0.5" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <UserObject label="" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-62">
+                    <mxCell style="vsdxID=1116;fillColor=none;gradientColor=none;strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="1" vertex="1">
+                        <mxGeometry x="192" y="233" width="22" height="21" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-63" style="vsdxID=1117;fillColor=#0078d4;gradientColor=#5ea0ef;shape=stencil(vVNLDsIgED0NSwxCrOm61nsQS1siQjOgrbeXCtH+4sIm3c3Me8P8eIhltuaNQJRYB+YqWlm4GrETolTqWoB03kIsRywrDYgKzF0XwW94z+ytm3n0L3Qhj/QZlDyDlx7e7jkwOVw8BJHJdowFMkR2IJMZHuE9iY93mHfSYjCOO2n0qLDiUAnsK+FS8WoE2VaIZhaOvSmpB1OkyS45Lhb/a5RP5+O1bDDItPKKe8x3stk5Zl9hxS2W9rHBCL904Y2vnEqpVFDjEJ/Kz4eCdFn+Ag==);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-62" vertex="1">
+                    <mxGeometry width="22" height="15" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-64" style="vsdxID=1118;fillColor=#50e6ff;gradientColor=none;shape=stencil(lZHBCsIwEES/Zq8lZqR4r/U/Ck3NYkxKGq3+vQmLaAWl3mY2b5ZlQmgm242GtJpSDCczc58sYU9as7cmcsqK0BKaIURzjOHie/FjV8iizuFaNtwkt1GqZLS6ixd3ENSx/4HWdbXdfceX8DO8AgUqYP0Zf1y8QLN4lTKwc9Lp+/tniXkkH4D2AQ==);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-62" vertex="1">
+                    <mxGeometry x="11" y="5" width="3" height="6" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-65" style="vsdxID=1119;fillColor=#c3f1ff;gradientColor=none;shape=stencil(UzV2Ls5ILEhVNTIoLinKz04tz0wpyVA1dlE1MsrMy0gtyiwBslSNXVWNndPyi1LTi/JL81Ig/IJEkEoQKze/DGRCBUSfoYEBSI+RQSWEb2KpZ2EGFnGDKM/JzENSboqqGqYbq1pKDMZjLIkuJqgcyEAETlpmTg4kbJHl0QMTKASJCGNXAA==);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-62" vertex="1">
+                    <mxGeometry x="7" y="3" width="7" height="4" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-66" style="vsdxID=1120;fillColor=#9cebff;gradientColor=none;shape=stencil(UzV2Ls5ILEhVNTIoLinKz04tz0wpyVA1dlE1MsrMy0gtyiwBslSNXVWNndPyi1LTi/JL81Ig/IJEkEoQKze/DGRCBUSfoYEBSI+RQSWEb2ysZ2oEFnGDKM/JzMOjHMbHqhhVqZmZnokFsYrxmEqhizGUAxmIwEnLzMmBhC2yPHpgAoUgEWHsCgA=);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-62" vertex="1">
+                    <mxGeometry x="7" y="5" width="3" height="6" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-67" style="vsdxID=1121;fillColor=#c3f1ff;gradientColor=none;shape=stencil(UzV2Ls5ILEhVNTIoLinKz04tz0wpyVA1dlE1MsrMy0gtyiwBslSNXVWNndPyi1LTi/JL81Ig/IJEkEoQKze/DGRCBUSfAUiHkUElhGdiqWduCBZxgyjOycxDUmxogKrcgHilMD5WxSQ5goBiIAPh17TMnBxIUCHLo4cNUAgSrsauAA==);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-62" vertex="1">
+                    <mxGeometry x="7" y="7" width="3" height="4" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-68" style="vsdxID=1122;fillColor=#9cebff;gradientColor=none;shape=stencil(UzV2Ls5ILEhVNTIoLinKz04tz0wpyVA1dlE1MsrMy0gtyiwBslSNXVWNndPyi1LTi/JL81Ig/IJEkEoQKze/DGRCBUSfoYEBSI+RQSWEb2KpZ24IFnGDKM/JzENSjqrYgFiFMFuwKiXRCQSVAxkI36Zl5uRAAgtZHj10gEKQkDV2BQA=);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-62" vertex="1">
+                    <mxGeometry x="11" y="7" width="3" height="4" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-69" style="vsdxID=1123;fillColor=#cccccc;gradientColor=#707070;shape=stencil(vVPBbsMgDP0ajkGA06Q5d+1/oJYkaCxEhK7s70eG25Gk2qQddjPPz7xnyyZwmHo5KiLY5J19VTd98T2BFyKEHnrltI8RgSOBQ2ud6py9Dpf0HuXMnKM3+z7/EFJdwyjnc5VgHwmp97T8Ak6Jf766VMAxzygAVtwhQWGXoCASVDV0VyELobKkNUoF2LIQYrm20UPmFTLlJ+S1UdgazS2gK9HQql4azdtBVw3dN0uf6zFJd45Zh1Y5f4zVoVfBKbYacvP3VjjDdyhk0FPhrJde22HBNdJ1qohSRWtkt0hNN6XGDfx0jg+plfSfO/lhif6hnd9XOAbf+99qY9L55Pn1vUQo3RocPwE=);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-62" vertex="1">
+                    <mxGeometry x="5" y="15" width="11" height="5" as="geometry"/>
+                </mxCell>
+                <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;p style=&quot;text-align:right;margin-left:0;margin-right:0;margin-top:0px;margin-bottom:0px;text-indent:0;vertical-align:top;direction:ltr;&quot;&gt;&lt;font style=&quot;font-size:8.47px;font-family:Calibri;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;&lt;b&gt;rg-cus-usbamcoe-dev-01&lt;br/&gt;&lt;/b&gt;&lt;/font&gt;&lt;/p&gt;&lt;/div&gt;" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-70">
+                    <mxCell style="verticalAlign=top;align=right;overflow=width;vsdxID=1124;fillColor=#ffffff;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=#bddafb;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="1" vertex="1">
+                        <mxGeometry x="504" y="134" width="145" height="268" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:8.47px;font-family:Calibri;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;&lt;b&gt;kv-cus-usbamcoe-dev-01&lt;br/&gt;Azure Keyvault&lt;br/&gt;&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-71">
+                    <mxCell style="verticalAlign=middle;align=center;overflow=width;vsdxID=1125;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=none;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="1" vertex="1">
+                        <mxGeometry x="501" y="191" width="151" height="29" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <UserObject label="" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-72">
+                    <mxCell style="vsdxID=1126;fillColor=none;gradientColor=none;strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="1" vertex="1">
+                        <mxGeometry x="566" y="171" width="21" height="22" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-73" style="vsdxID=1127;fillColor=#5ea0ef;gradientColor=#0078d4;shape=stencil(tVPbcoIwEP2aPJJZEkL1Wel/ZGqAjClhlljt3zd0aQtiRWf0bS8nu2f3ZJncdLVuDRPQBfR7c7S7UDO5ZULYpjZoQ7SYLJjclB5Nhf7Q7MhvdY/srXf/0Vc40bss5ZnoXwn4pAh8e68E1vgWMziA1YqrFYFxQCvJ85xCAygFmNQbIxJ9sl2CPuhgfTPuB05jZZLYLymdroZSlOqOxrSj8HWGuZoxfBEThv/NfDc/uIGfs83t617S5me3l2eHmTpZzmU2mX0tOKRP1ie9znE956gW9Pn9Uw9SaMJwSaGzpUfj75hK6xzd4jh/fnwxRIcriy8=);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-72" vertex="1">
+                    <mxGeometry x="1" width="20" height="21" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-74" style="vsdxID=1128;fillColor=#FFFFFF;gradientColor=none;shape=stencil(vVHLDsIgEPwajiQI6RfU+h8bu22JCGRB2/69kG1iazx58DazM/vIjjBtmiCi0CplCjecbZ8nYc5Ca+snJJsLEqYTph0C4Ujh4XvmEaqzont41gkL96naodXKrGF6YSfQtUi0OXXDVlqPfJNP6usotUhYbJIUMmQb/GGrAxpRljVycDBuc1hKM2LclX8/7H9nFfB+82Cd45T2+mcspcSRmu4F);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-72" vertex="1">
+                    <mxGeometry y="1" width="20" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-75" style="vsdxID=1129;fillColor=none;gradientColor=none;strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-72" vertex="1">
+                    <mxGeometry x="3" width="13" height="22" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-76" style="vsdxID=1130;fillColor=#ffd70f;gradientColor=#fea11b;shape=stencil(xVfbUsIwEP2aPrKTZHNpnhH/oyMFOlbKhCr49wYD1CVtEMX61m6yl3POJrPJcLpdFZsyE2zbuua53FXzdpXhQyZEtV6Vrmr9V4azDKeLxpVL17yu5+F/Uxx2Hr5emrdDhH3wsxK0PHgJ9h4saAHzT8tjcCjck191Rweegwr73dGBc1AYTINBBQI/WvaTYl9tJ65pi7Zq1mGdhbW6cMty4hNOFnWxJEvbXVluIvOxxLpaJzF16XsdtABrKAmAmORA8ogEmRMS0ADD/qAjcJDI3rtfAeo0ZXEbxBQoSSiIgna9NQYFHKioSgMXw5AU8AtEnoILTREEpzFzQHNXRDyBKEqf56fO7YWkzx3XQbJUI1TABIlpPW9iLJGk79Ocprcg1DAkCfwCkgBFVVL+OIuBmCNA0vJcUMcoVemXDsZfNhRgbsDwYdJEfFhBGUJaT0zVEfv3pGmQlqY/Fz0A6dSkHSRtCaSemAy4vSukxGmNGTUmeQF5wBGkqyoZCfa+kG5SyRdk0yrdLJK2oP9PI1+PSmt0+0nyBxzH0yi6TTQDdtP1o04z3jfHq2hkpDOmYvQQAtfDBHMWzVZdh/QH9BLcebhMdPQP6jsDHqGhr3DtP7qXwKKq6/CQ+Lp++XLwpvDqwNkH);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-75" vertex="1">
+                    <mxGeometry width="13" height="22" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-77" style="vsdxID=1131;fillColor=#ff9300;gradientColor=none;fillOpacity=75;strokeOpacity=75;shape=stencil(vVRBcsMgDHwNR2swAhLOafoPJsE2U2o82GmS3xcXd1ocx51efBO7WmkWJAge+kZ3hjDaD8G/mas9Dw3BF8KYbRsT7BAjgkeCh8oHUwd/ac/p3Okxc4ze/cdY4ZZ0pQAhRxWj94QoBaX6Ql6TwNn2fwIdTpENk0CUQBNNw6QQwMqEfBelNC8pAPmUUeib7YvgBz1Y3yZ+ynY61KaI7YrK6Tqj+qsx3QO87GjWnIOUK3YQEOd2OM/s7B7uiEKJW/lZ6b7oiO9hv8sdcVAqc/TkhjZw82wwFq1IBmz2OBJQ5LO2MsBbTNvf+xODn3WtrHNp23/z8/WOUPoa8PgJ);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-75" vertex="1">
+                    <mxGeometry x="5" y="13" height="6" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-78" style="vsdxID=1132;fillColor=#ff9300;gradientColor=none;fillOpacity=75;strokeOpacity=75;shape=stencil(vVPLDoMgEPwajhoFTOrZ2v8gFZWUillotX9fLMT6aHuwibd9DMzOwiCS6Zq1HOFIG1AX3onC1IgcEcaiqTkIYyNEckSyUgGvQN2awuUtG5BDdFX34YbenYuGEzh6uCyhYfwqnByWwdk2wWOTkGIHB4+nSZi6ygriEXHkGfqA9UIHoAwzQjUzdsmg4oElC0rJqllLd5y3q7IfT4pmIiWlYXL4SL5VzTj8cj07qFlyj8NtFbNez24vs/oV/z3Ll8XsIOS3W2zwtlkppHQunfaXtrQlZ2mSPwE=);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-75" vertex="1">
+                    <mxGeometry x="3" y="6" width="7" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-79" style="vsdxID=1133;fillColor=#ff9300;gradientColor=none;fillOpacity=75;strokeOpacity=75;shape=stencil(vVPLDoMgEPwajhoFTOrZ2v8gFZWUillotX9fLMT6aHuwibd9DMzOwiCS6Zq1HOFIG1AX3onC1IgcEcaiqTkIYyNEckSyUgGvQN2awuUtG5BDdFX34YbenYuGEzh6uCyhYfwqnByWwdk2wWOTkGIHB4+nSZi6ygriEXHkGfqA9UIHoAwzQjUzdsmg4oElC0rJqllLd5y3q7IfT4pmIiWlYXL4SL5VzTj8cj07qFlyj8NtFbNez24vs/oV/z3Ll8XsIOS3W2zwtlkppHQunfaXtrQlZ2mSPwE=);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-75" vertex="1">
+                    <mxGeometry x="3" y="7" width="7" as="geometry"/>
+                </mxCell>
+                <UserObject label="" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-80">
+                    <mxCell style="vsdxID=1134;edgeStyle=none;dashed=1;dashPattern=4.00 2.00;startArrow=classic;endArrow=none;startSize=2;endSize=2;strokeColor=#0070c0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;" parent="1" edge="1">
+                        <mxGeometry relative="1" as="geometry">
+                            <Array as="points"/>
+                            <mxPoint x="562" y="188" as="sourcePoint"/>
+                            <mxPoint x="403" y="188" as="targetPoint"/>
+                        </mxGeometry>
+                    </mxCell>
+                </UserObject>
+                <UserObject label="" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-81">
+                    <mxCell style="vsdxID=1135;fillColor=none;gradientColor=none;strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="1" vertex="1">
+                        <mxGeometry x="189" y="75" width="19" height="19" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="2" value="" style="edgeStyle=none;html=1;" edge="1" parent="1" source="WWnUsWD_ju90Q3kVEC6I-82" target="WWnUsWD_ju90Q3kVEC6I-161">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="3" value="" style="edgeStyle=none;html=1;" edge="1" parent="1" source="WWnUsWD_ju90Q3kVEC6I-82" target="WWnUsWD_ju90Q3kVEC6I-161">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:8.47px;font-family:Calibri;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;&lt;b&gt;App Server&lt;br/&gt;vm-cus-usbamcoe-dev-01&lt;br/&gt;(Windows Server 2022 Datacenter)&lt;br/&gt;Tibco Queue Listener&lt;br/&gt;&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-82">
+                    <mxCell style="verticalAlign=top;align=center;overflow=width;vsdxID=1136;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="1" vertex="1">
+                        <mxGeometry x="136" y="250" width="134" height="45" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <UserObject label="" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-83">
+                    <mxCell style="vsdxID=1137;fillColor=none;gradientColor=none;strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="1" vertex="1">
+                        <mxGeometry x="640" y="154" width="19" height="17" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-84" style="vsdxID=1138;fillColor=none;gradientColor=none;strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-83" vertex="1">
+                    <mxGeometry width="19" height="17" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-85" style="vsdxID=1139;fillColor=none;gradientColor=none;strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-84" vertex="1">
+                    <mxGeometry width="4" height="17" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-86" style="vsdxID=1140;fillColor=#949494;gradientColor=none;shape=stencil(vVXBbsMgDP2aHGOBCQHOW/cfaKUtWpZUJFu7vx8ZqVqCwlSty43As51nP9sFe+oP+mgKJP3gujdzstvhULDnAtG2B+Ps4E8F2xTsadc5s3fdR7sN30c9IsfTe/c5ejgHOzJaIPkKX1KAoj83LwGs3at/dROYgQpwN+ED9uKLguKxOwlisjiX+mz70nWDHmzXRsEb7fam9KHKXaP30VN/MuaYXE8/19j2hgkjgCwKrxBktWwgJBCMDRRItUy/Aooz/kB4lALJoGZznxzXyoEPJnCeA85yFZXZkioJWMcOKeBqfCoEKmNJMaAZhfoS1UmJRESpSnQiEbB6KCWaoZSEp2Im07uaLk0RrUHVa9FJBSJB8j8ILlGwAP7Y4mT0lrYvAZ5h4+XGE7nVEaF0ypDr0Pj/oei7lUbRvTjkMj4Z4ZReOmpJnDRXzni9UATC1qL+y2a7C+wP1wW6s00T9u/t+3zh+quwrNnmGw==);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-85" vertex="1">
+                    <mxGeometry width="4" height="17" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-87" style="vsdxID=1141;fillColor=#a3a3a3;gradientColor=none;shape=stencil(vVPbcoMgEP0aHt0BFlGf0+Q/mASVqRUHTWP+vli0FU3St77t5ZxdzrCH4KGvVacJp/3g7Lu+mctQE3wjnJu21s4MPiJ4JHgordOVs9f2EvJOTcgp+rCf04Qx8AQFVkwsTu+hwij9zk8B3ph2DWcgZQQvMsjFc0KRA8WIkDJguCYod/ZdNxMQxIx3C+FnwjKzgDQaKRDSfIYkajR94uygBmPb0A+CaKNcpRO/LikbVUWt/qZ1tys/VJQjYKzIF8QrQTLfChKRniyDIp5IQcj/0oMUZLzd3wSmzwkMRBbhpQDB1/jz1YUbYzsG21LoyBfNfPlVvgdhJO8+p1IuH//wpZwDja81F1CwF+f9lxt88Ouk0jRNMOK6v3WeLwXX4vEL);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-85" vertex="1">
+                    <mxGeometry width="4" height="3" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-88" style="vsdxID=1142;fillColor=#a3a3a3;gradientColor=none;shape=stencil(vVPRboQgEPwaHt0gi+I+X6//QXqopFYuaHvXvy8G27qXeGmTpm/L7gwwAyPwMPX27ISS0xzDs7v409wLfBBK+bF30c+pEngUeGhDdF0Mr+Mpr892QS7VS3hbdrhmHhkwtLCUfM8dTUC585gJgx83BF2CVoyAoPQWb+NTGsYVX4HGDI8r3gCZ3FkhSGBKtqVc54W9+qmIYbazDyObDTZ2rkhnFe1gOzaaLs6dN+1yX43kSiqgeh9cgsLf4BWB5roqAtT7BNN8mbUSiEDV++Yi1A03N9nNvG0QGv5c6cXLP7VX3nFMcoOr+vM2O3Ju/0oFEpmee//1HwT9IC6p+A5b64chZ3U7vw1nauVg4/ED);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-85" vertex="1">
+                    <mxGeometry y="14" width="4" height="3" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-89" style="vsdxID=1143;fillColor=#949494;gradientColor=none;shape=stencil(vVXbbsMgDP2aPMbiEgI8d91/oJWmaFlSkWzt/n5kpEsBlalTlzfAx3aOfWIXdDMc1FEXBA2j7V/1yezGQ0GfCkJMd9DWjO5U0G1BN/ve6sb2793O349qQk6nt/5jinD2fhihyYegT38XHCT+fnn2cGVfnNXOcArSw+2M99hLNCkAsTCeAD67nEt1NkNp+1GNpu+8fc7eKtvo0uUq961qAtNw0vp49Rx8XWu6KzK1BM6D9JKAqG47EAxShA4ShLzNvwJMogL8ML5UtAbK45iMrFUDBETEJWA011GRbSkGXoXxMJDV2DAOgoSCooAzAnUNqpMG8YARS1QiCJDqoZRQhlKSHvNIpHf9c2mJnAJlvRadRB8CBPu73BL5cmCPbU1Gbemvi4BlyDixsURsdcAnnTBoGRj/PxCX6Ttnr6PuhPh0fmPHKKtNEVUAgZRBBeIN4yJKvFYBfl1vd8LdYdmke9O2fhFf2+PN65781qbbLw==);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-84" vertex="1">
+                    <mxGeometry x="14" width="4" height="17" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-90" style="vsdxID=1144;fillColor=#a3a3a3;gradientColor=none;shape=stencil(vZPBcoMgEIafhqM7wALCOU3fg0lQmVp10DTm7avFTEXH9Nbbsvv9Cz+zS/DUV7ZzhNN+CO2Hu/vrUBF8I5z7pnLBD1NE8EzwVLTBlaG9Ndd47uxMztFn+zV3GKNOGtBsVnH6iBlG6c/5PeK1b9a4BhQJbnLQ4ljAwOQJLxkwXPM2XKZqWHgEEas0PAVAl8yCUJBJR4Eg9UJkdvR9FtrBDr5tFj7WahtKl023ZUVty6TU353rVmn2wo8ClRrC548c+FF660ckdjgHmnakINR/+VEGcOPHgMJjgdEgMREohDy54XILccTYXsK2GjryPcX3FKbTSR9LQknQ6vi5eQ4mHVgtgJkXE/7XQkzB7zIVvq7jLq7r2+WbUnFx8fwN);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-84" vertex="1">
+                    <mxGeometry x="14" width="4" height="3" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-91" style="vsdxID=1145;fillColor=#a3a3a3;gradientColor=none;shape=stencil(vVPLUoQwEPyaHJnKC0LO6/ofKTdAykioEN317w1mVQZFL1vehunumeoOQ8RhHsxkCadziuHRnt0pDUTcEc7dONjoUq6IOBJx6EK0fQzP46l8T2ZhLtVTeFkmXIqOgZSLiNPX0pAatH7v3Be+d+OKX7fAayQQwOWab+JDBuMHH6Qo9HjlKyjjPyfmhS2aSK94ZS5urmJIJrkwIsyb2Nsqr6o6b3oEzWdrp2/tH80wSrGVGnRzM7piUGskyFaF3BdwDgwLtAbe7IcrQDEcbo4bhcsaUPi5tAJ203zZviEKEi+vG2j5b35ks/VDN4b2/9d/MPT3teTi69Q653251DW+Pc3cKmctjm8=);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-84" vertex="1">
+                    <mxGeometry x="14" y="14" width="4" height="3" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-92" style="vsdxID=1146;fillColor=#32bedd;gradientColor=none;shape=stencil(lZFhDoIwDIVP079kthEPgHgPEoZrnBsZU+D2bmmMYiKBf+9132uaN6BqME2vAdUQg7/pkdtogM6AyM7owDEpoBqo6nzQ1+AfrhXfN5nM6u6fecMkuYNSOYNqFi/uIqhlt4KWZXHE//gSfoc3oEQFnbafsePiBZrEp5SOrZVOv99/S0wj+QCqXw==);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-84" vertex="1">
+                    <mxGeometry x="9" y="5" width="5" height="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-93" style="vsdxID=1147;fillColor=#9cebff;gradientColor=none;shape=stencil(UzV2Ls5ILEhVNTIoLinKz04tz0wpyVA1dlE1MsrMy0gtyiwBslSNXVWNndPyi1LTi/JL81Ig/IJEkEoQKze/DGRCBUSfoYEBSI+RQSWEbwrhukHU5mTmIak1NdAzMEVRDdONVTklBuNRTIqL8asFMhDBkpaZkwMJVWR59GAECkGiwNgVAA==);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-84" vertex="1">
+                    <mxGeometry x="3" y="2" width="11" height="6" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-94" style="vsdxID=1148;fillColor=#50e6ff;gradientColor=none;shape=stencil(UzV2Ls5ILEhVNTIoLinKz04tz0wpyVA1dlE1MsrMy0gtyiwBslSNXVWNndPyi1LTi/JL81Ig/IJEkEoQKze/DGRCBUSfoYEBSI+RQSWEb2ysZ2IBFnGDKM/JzMOjHMbHqhhVqZmZnqkRsYrxmEqhizGUAxmIwEnLzMmBhC2yPHpgAoUgEWHsCgA=);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-84" vertex="1">
+                    <mxGeometry x="3" y="5" width="5" height="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-95" style="vsdxID=1149;fillColor=#9cebff;gradientColor=none;shape=stencil(UzV2Ls5ILEhVNTIoLinKz04tz0wpyVA1dlE1MsrMy0gtyiwBslSNXVWNndPyi1LTi/JL81Ig/IJEkEoQKze/DGRCBUSfAUiHkUElhGdiqWduBhZxgyjOycxDUmxogKrcgHilMD5WxSQ5goBiIAPh17TMnBxIUCHLo4cNUAgSrsauAA==);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-84" vertex="1">
+                    <mxGeometry x="3" y="8" width="5" height="6" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-96" style="vsdxID=1150;fillColor=#50e6ff;gradientColor=none;shape=stencil(UzV2Ls5ILEhVNTIoLinKz04tz0wpyVA1dlE1MsrMy0gtyiwBslSNXVWNndPyi1LTi/JL81Ig/IJEkEoQKze/DGRCBUSfoYEBSI+RQSWEb2KpZ24GFnGDKM/JzENSjqrYgFiFMFuwKiXRCQSVAxkI36Zl5uRAAgtZHj10gEKQkDV2BQA=);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-84" vertex="1">
+                    <mxGeometry x="9" y="8" width="5" height="6" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-97" value="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:8.47px;font-family:Calibri;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;vnet peering&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" style="text;vsdxID=1151;edgeStyle=none;dashed=1;startArrow=none;endArrow=none;startSize=2;endSize=2;strokeColor=none;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;align=center;fillColor=none;gradientColor=none;whiteSpace=wrap;;html=1;;rotation=0.09000000000003183" parent="1" vertex="1">
+                    <mxGeometry x="102.88000000000011" y="223" width="66.24" as="geometry"/>
+                </mxCell>
+                <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;p style=&quot;text-align:right;margin-left:0;margin-right:0;margin-top:0px;margin-bottom:0px;text-indent:0;vertical-align:bottom;direction:ltr;&quot;&gt;&lt;font style=&quot;font-size:8.47px;font-family:Calibri;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;&lt;b&gt;sn-cus-lbpe-&lt;/b&gt;&lt;/font&gt;&lt;font style=&quot;font-size:8.47px;font-family:Themed;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;&lt;b&gt;appspii-dev-002&lt;/b&gt;&lt;/font&gt;&lt;font style=&quot;font-size:8.47px;font-family:Themed;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;&lt;br/&gt;&lt;/font&gt;&lt;/p&gt;&lt;/div&gt;" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-98">
+                    <mxCell style="verticalAlign=bottom;align=right;overflow=width;vsdxID=1153;fillColor=#FFFFFF;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);dashed=1;dashPattern=2.00 2.00;strokeColor=#0070c0;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="1" vertex="1">
+                        <mxGeometry x="121" y="75" width="345" height="40" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;p style=&quot;text-align:right;margin-left:0;margin-right:0;margin-top:0px;margin-bottom:0px;text-indent:0;vertical-align:middle;direction:ltr;&quot;&gt;&lt;font style=&quot;font-size:8.47px;font-family:Calibri;color:#ea700d;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt; Network Tier 3&lt;br/&gt;&lt;/font&gt;&lt;/p&gt;&lt;/div&gt;" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-99">
+                    <mxCell style="verticalAlign=middle;align=right;overflow=width;vsdxID=1154;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=none;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="1" vertex="1">
+                        <mxGeometry x="384" y="75" width="73" height="20" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <UserObject label="" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-100">
+                    <mxCell style="vsdxID=1162;edgeStyle=none;startArrow=none;endArrow=classic;startSize=5;endSize=2;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;exitX=0.788;exitY=1.093;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.085;entryY=-0.264;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="WWnUsWD_ju90Q3kVEC6I-162" edge="1" target="WWnUsWD_ju90Q3kVEC6I-161">
+                        <mxGeometry relative="1" as="geometry">
+                            <Array as="points"/>
+                            <mxPoint x="202" y="100" as="sourcePoint"/>
+                            <mxPoint x="204" y="230" as="targetPoint"/>
+                        </mxGeometry>
+                    </mxCell>
+                </UserObject>
+                <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:8.47px;font-family:Calibri;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;&lt;b&gt;ilb-cus-usbamcoe-dev-01&lt;br/&gt;&lt;/b&gt;&lt;/font&gt;&lt;font style=&quot;font-size:8.47px;font-family:Calibri;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;Internal Load Balancer&lt;/font&gt;&lt;font style=&quot;font-size:8.47px;font-family:Calibri;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;&lt;b&gt;&lt;br/&gt;&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-101">
+                    <mxCell style="verticalAlign=middle;align=center;overflow=width;vsdxID=1173;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=none;points=[[0.26,1,0]];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="1" vertex="1">
+                        <mxGeometry x="215" y="83" width="100" height="19" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <UserObject label="" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-102">
+                    <mxCell style="vsdxID=1272;fillColor=none;gradientColor=none;strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="1" vertex="1">
+                        <mxGeometry x="385" y="242" width="19" height="17" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-103" style="vsdxID=1273;fillColor=#7a7a7a;gradientColor=none;shape=stencil(nZBRDoQgDERP03+WHsHFe5iISyOCQdT19kIaIxq//Jtp3zTpAFaTaUYNUkwx+F6v1EYD+AUpyRkdKCYFqACrzgf9C352LfuxyWRWg1/yhT/nRE5IsZWuZtCSK8CPeI0e/hF+jV7AJM4PO7KWCyr390bSiNtEtQM=);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-102" vertex="1">
+                    <mxGeometry x="8" y="1" width="1" height="7" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-104" style="vsdxID=1274;fillColor=#1490df;gradientColor=none;shape=stencil(lVJRDoIwDD3NPjGDgeg34j0WGbA4GSlT5u3dLIpICOGv7etr+9oSlnU1bwWJaGdAX0UvC1MTdiJRJJtagDTOIiwnLCs1iAr0vSnQb7nP9NZNP3wFi7yQUs+J6BP95LBLw3fkjOkcLg4F+4WTBAkwMvbI+NSMw118nFQdetiAW9kFoA03UjcTTHGoROC6BaXi1TAcQl0vRDsLD/Mp2Yj11otiwpmYJJ2IWV7QZjl0s5zV6zhjvGwplcLH+MX/P8GF8ItY/gI=);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-102" vertex="1">
+                    <mxGeometry x="8" width="2" height="2" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-105" style="vsdxID=1275;fillColor=#5ea0ef;gradientColor=#127fd9;shape=stencil(tVXRcsIgEPyaPOYGuEDg2dr/YCoq0zRxSFrTvy8pzsQTo1OnvpFjuduFnU2Bq35vD64QrB9C9+6OfjPsC3wphPDt3gU/xFWB6wJX2y64Xeg+2036PtgJOa0+uq+pw5jOKQTFp1OCfacK+/16TeDGt2dglHADa8Nb3AkzVtYJHE7oyoDRqXQCCQPSkI7GgDgdG0s7+r4M3WAH37XnE1ljw86VcWK5beyObPVH5w5Z+TpHDYJTjjLeR8bRVISjZqDMv3LkyxyFgEpRjshBKsIxexiuAfXzKFJb5B6axy9pkiLTpCqiKe+qI0Y9Jor/WZSUUJuF8VdF8RoYUlECwSARJSsQ1O989tvT/c4ViAsvxafQ9N6jcET6mow9j2Fupfrq8MWQ0fdCJu/JgD2YMQs+uqPoRmjGxRzNW980KdnP9y+jPJbSbwDXPw==);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-102" vertex="1">
+                    <mxGeometry x="4" y="9" width="6" height="4" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-106" style="vsdxID=1276;fillColor=#5ea0ef;gradientColor=#127fd9;shape=stencil(vVXRcsIgEPyaPOaG40iAZ2v/g6moTNPEIbHavy8psUoS7UxHfSN3x94usLmMFu3W7GzGWdv55t0e3KrbZvSSce7qrfWuC6uMlhkt1o23G9/s61X83pm+sl99NJ89wjHuKzUo3e/i7CtGGEj6CbzGeuPfQtIP9QJBY6z3w4ZCgh4ghiLJgDABVUCnktwcXZv7pjOda+qhZ8xVxm9sHhrm68psklR7sHZ3EcbrFEkCFiOKCAITikF3wROKqIHoWRw5B8VTjoRQyJSjAJ7ejUIo5eM4Vq6+eBpU/B7IpP01UXqiqVSJpikoqoeee6pJEHB1pf2sJiwnF8XPGCdUMTbR3TWxmxTF6L2Hm5BlSpFAFqnPH8dv+o7UTOt585aAYmReBiw17xQR2dPkBFeSmG3+f0Hhb6RTTHZvo99S9OcMCIvzAFm7qorz5zI/HjghFIcVLb8B);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-102" vertex="1">
+                    <mxGeometry x="7" y="11" width="6" height="4" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-107" style="vsdxID=1277;fillColor=#50e6ff;gradientColor=none;shape=stencil(vVPLcoQgEPwajk7xUITzZvMfVBaVihELSVb/PhBMVnZLc9vb2D09U83YiJ2mTo0aUTx5Z9/11Vx8h9gLotQMnXbGhwqxM2KnxjrdOvs5XNL3qGJnrD7sV5wwJ50UwGlUUbysCIGq/EFek6A3w1ZAgJW5QEBVbwXKvQXWrYISJEv9bvlF6nXC2iJKoGJnJp4LNZupcNYrb+yQeJy4XrlWF2Ff0fSqzajpqvW4gcm+JQoyfwKKoeL7jgjO/UjgJPPzMJCDlM9yQzDQOtuOD655e+fl7xb88Jqivr8mF5n7x5nxn3mW/YPte/3/BSAUt/g0pu9T+rb8fdwClKLKzt8=);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-102" vertex="1">
+                    <mxGeometry y="11" width="5" height="6" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-108" style="vsdxID=1278;fillColor=#1490df;gradientColor=none;shape=stencil(vVPLcsMgDPwajtYIgR+c0/Q/mAbbTF3jwaRx/764eKYmHae33MTuIrFCYuI093oyjHAO3r2bm72EnokXRmTH3ngbYsTEmYlT67zpvLuOl3Se9Kpcow/3uWZY0j2FIMr1FuFXQjhI/gO8Jv1gx72+gZIyvQKSe732b5H0m74ETNnQb3oJTQIOM/IKcHvTUujFzoV3QQfrxsRj4gbtO1PEckU76C6j5psx0w5+YIhz4DIvj3gsJ1C5WhEQHfvnCFjnDVBQlVkH/uSsY0vUsxrQCCD1cAJyRxLUnSEJdZV/6fFQPcHQ/yMdg999aO0wpHXa8/f7E6G0e+L8DQ==);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-102" vertex="1">
+                    <mxGeometry y="6" width="5" height="6" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-109" style="vsdxID=1279;fillColor=#50e6ff;gradientColor=none;shape=stencil(vVTLcoMwDPwaH9EYG/w4p+l/eBoDnrqYMU6T/H1NnbYYBtJTbmJ3JVk7Eogexk4NGhE8Bu/e9cWcQofoCyLE9J32JsQI0SOih8Z53Xp37k/pe1CTcoo+3OdU4ZrySqjElETwLQGyBCq/kdekV/4tsv6uryCR2N9+AE4S8luR8qyiiBJ6lxTqasbCu6CCcX3iceKs8q0uYreisarNqPGi9TCDy/n7rOn1v7pv6BfzP9ALCbzKEvC2WHLAefUI8G1zJciFuxJYmbm7LkkwsPpp9tbAZL4vAmqxty9ivTD5SAL4qiQTz5pop/uGnomVAXLHsYcHFoO/62yMtem45/zymiOU/gT0+AU=);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-102" vertex="1">
+                    <mxGeometry x="13" y="11" width="6" height="6" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-110" style="vsdxID=1280;fillColor=#1490df;gradientColor=none;shape=stencil(vZPLcsMgDEW/hqU1PGIb1mn6H0yDbabUeGSax98XF2dqkiHdZSd0rwQHEBH7edCTIZzOAf2nOdtjGIh4I5zbcTBoQ4yIOBCx7zyaHv33eEzrSS/OJfryp6XDJdWxBppmqeL0umZAyN/Ee/I7O278qgWW2VsJTb31a/yIKt76U6A8FeBaoWDdsNRScWA3S6Uvdq7QBx2sH5NOk+Y09qaK21Wd030mzWdjpk2alYGkBJXzU1p2M9iJ3F2DkmX8GpjI6XegeIb/0FIBa19FH98iv/t4mmc0lN3TyBym/J1eQPP/Z47B3yR01rk0SFv9fnJiKk2dOPwA);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-102" vertex="1">
+                    <mxGeometry x="13" y="7" width="5" height="6" as="geometry"/>
+                </mxCell>
+                <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:8.47px;font-family:Calibri;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;&lt;b&gt;pe-cus-usbamcoe-kv-dev-01&lt;br/&gt;&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-111">
+                    <mxCell style="verticalAlign=top;align=center;overflow=width;vsdxID=1281;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=none;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="1" vertex="1">
+                        <mxGeometry x="344" y="257" width="100" height="33" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <UserObject label="" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-112">
+                    <mxCell style="vsdxID=1282;edgeStyle=none;dashed=1;dashPattern=4.00 2.00;startArrow=classic;endArrow=none;startSize=2;endSize=2;strokeColor=#0070c0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;" parent="1" edge="1">
+                        <mxGeometry relative="1" as="geometry">
+                            <Array as="points"/>
+                            <mxPoint x="556" y="254" as="sourcePoint"/>
+                            <mxPoint x="404" y="254" as="targetPoint"/>
+                        </mxGeometry>
+                    </mxCell>
+                </UserObject>
+                <UserObject label="" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-113">
+                    <mxCell style="vsdxID=1283;fillColor=none;gradientColor=none;strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="1" vertex="1">
+                        <mxGeometry x="559" y="238" width="36" height="26" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-114" style="vsdxID=1284;fillColor=none;gradientColor=none;strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-113" vertex="1">
+                    <mxGeometry width="36" height="26" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-115" style="vsdxID=1285;fillColor=#0078d4;gradientColor=#83b9f9;shape=stencil(vZTBcoMgEIafhqM7sIuK5zR9D6ZBZWrFQdOkb18spg3GaU/1tuy/Cx8/uowOY6sHw5CPk3ev5mJPU8voiSHavjXeTiFidGR0qJ03jXfn/hTXg54r5+jNvc87XGOf4pDPTcg/YoIUoPjKPMd67V+C6pd6VJBXscHfOiqQMqaWolwAUbIrX/RMX+2YeTfpybo+0TrtG5OF07K6000ijRdjhof0Nl8FuOKTHFI8JJCY4GEBpdwNsQQuVxaWQAkiT/AKAiF2xJPqAa9KHVQgigRR8H984s72d59sGR5LbR6+fR8CtbYbQaUX+sa/Oa6gULs5HnDEilCALBLCX37UHTz/e0yE4GfG1Lbr4oi619czKaTiPKPjJw==);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-114" vertex="1">
+                    <mxGeometry width="36" height="26" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-116" style="vsdxID=1286;fillColor=#f2f2f2;gradientColor=none;shape=stencil(xVnLctswDPwaH43h+3FO0//QJHKiqWtnZKdx/75QJVIGZCvuxGJvNkWKywWwAKiVfji8Vm/1SonDsd3/qD+a5+PrSn9bKdXsXuu2OeKvlX5c6YfNvq1f2v377rn//1Z1M7tfP/e/ujec+nXBQJDdKiV+9yPOQvR/R773C7bNbnaBgOiuz/cOhP3SfB8hqusLpBBfmf7Px50soIRKCyqSBdqA0OcLqvYJn7ZpgQfX8yHacYXrtxhRg1bkrSqAHICd1tWpOazb/bE6NvvdwHL/bFu1L/Uad1xvttULeXT4qOu3s2F5HaMBLSnEAMYRhBEkNZuSEGMpgBq0oQAdWMcpdNSS0oGypRA6cIEilHq04DBiwFOEOsVKAYToud4zRxTj/oNVDRhDMUZYkEQajdPdNQh3/UjKZorTkUzMvnyNdXHX44hZxiNzCi1B09BH9aB64u7M9xxAAVZRgCjfzhKAVE/RImnJEvie3ttebSXdfPirNahEn0oeIpNyDiNGpAwhTjqpl09+NYwYl8552bNCskIixua8IKYBleYgOaacaAuWV/wEoQelKcKYs1EJ1XaRI1SGc5h0c8y/NpRC6CEwMyMgoyhEDFmK0OdzFVBtB3KqIZ7aWXASFzYzVe3J7t4nGb8cWxIk8wsjwXHSaTIPKlVZJXQx5CIvk25HURmOocBS5fYoCAtq403azdK5BeYYIReaRSBy38VqIleNOaFoqqLGQCxm6k6kmARgajA0Bc4V/YtgZD3N5z0HbVKcy0VQ0izzWUjyAhtDkhpq+lL0N3FfqZ5zJg/TNor1ACh7hhJlc+IvgDDm1JEhYhdHEx7Wp94RiCIPFPB2wUnEYok5u445SWcSy8UjSi8va1B6WTOqFUiak4u6ohqDP9Pos9SlSRGonTGggi8GUU5aD4OVMqMRJ1FLO3Hvpn4+oiU3tQZa2WAAOUojJllZMqQj75kxPGiDaTCnUtUJAsKC3kizg3W8DUl3YBenO+xs7O3T8e2Wvt0HdkE2saphwYFCndqQGxJUAcpuyI80oU5ZGCvsiyzEiWsjL6zywVQg6Us7XMVurEIuaM8g5t4+axZvceMoxss3PwYC86WOWepLKBGROjTmNF2sDe8w+glGLhETHlGglSqFEWsO3uaO97mjN7I6HE8mC3qj4QHj8oXuGIXuP7LY3ffwVlzkNDuWoLQyKe2MiY/sjJ43rnNiVuC64AYtxR/jB61Ns93238POn/MPYDjUfzzTj38A);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-114" vertex="1">
+                    <mxGeometry x="8" y="11" width="20" height="10" as="geometry"/>
+                </mxCell>
+                <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:8.47px;font-family:Calibri;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;&lt;b&gt;sqldb-cus-usbamcoe-dev-01&lt;br/&gt;Azure SQL DB&lt;br/&gt;&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-117">
+                    <mxCell style="verticalAlign=middle;align=center;overflow=width;vsdxID=1287;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=none;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="1" vertex="1">
+                        <mxGeometry x="501" y="264" width="151" height="29" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:8.47px;font-family:Calibri;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;TCP: 1433&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-118">
+                    <mxCell style="vsdxID=1288;edgeStyle=none;startArrow=none;endArrow=classic;startSize=5;endSize=2;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;align=center;" parent="1" edge="1">
+                        <mxGeometry relative="1" as="geometry">
+                            <mxPoint as="offset"/>
+                            <Array as="points"/>
+                            <mxPoint x="265" y="242" as="sourcePoint"/>
+                            <mxPoint x="394" y="242" as="targetPoint"/>
+                        </mxGeometry>
+                    </mxCell>
+                </UserObject>
+                <UserObject label="" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-119">
+                    <mxCell style="vsdxID=1289;fillColor=none;gradientColor=none;points=[];labelBackgroundColor=none;rounded=0;strokeColor=none;html=1;whiteSpace=wrap;" parent="1" vertex="1">
+                        <mxGeometry x="147" y="109" width="19" height="12" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-120" style="vsdxID=1290;fillColor=#ffffff;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=#ffffff;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-119" vertex="1">
+                    <mxGeometry x="2" y="4" width="15" height="3" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-121" style="vsdxID=1291;fillColor=none;gradientColor=none;points=[];labelBackgroundColor=none;rounded=0;strokeColor=none;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-119" vertex="1">
+                    <mxGeometry width="19" height="12" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-122" style="vsdxID=1292;fillColor=#86d633;gradientColor=#5e9624;shape=stencil(vVHLDsIgEPwajiQI6RfU+h8bu22JCGRB2/69kG1iazx58DazM/vIjjBtmiCi0CplCjecbZ8nYc5Ca+snJJsLEqYTph0C4Ujh4XvmEaqzont41gkL96naodXKrGF6YSfQtUi0OXXDVlqPfJNP6usotUhYbJIUMmQb/GGrAxpRljVycDBuc1hKM2LclX8/7H9nFfB+82Cd45T2+mcspcSRmu4F);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-121" vertex="1">
+                    <mxGeometry x="8" y="4" width="2" height="2" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-123" style="vsdxID=1293;rotation=135;fillColor=#50e6ff;gradientColor=none;shape=stencil(vVPLbsMgEPwajl7x8ItzmvwHarCNSo21Jo/+fXFBiW3FSS/tbZmd2dEAS8Ru7NSgCaejR/ehL+boOyLeCOem7zQaHyoi9kTsGoe6RXfqj/E8qIk5VZ/uPE24Rl1ZQSUnFadfEclrYMUPcogCa/qZQHLg7LlA4XvoYhIEgzryMQkYyIQkCqN0MbGgwERiZOpqxgydV964PvYT2ypsdRbcssaqdtEaL1oPM5htB1qbyxKo2I7DCihWeQTIapGnziHni6E3k7/PU9KHzr/h3u996yXli5d89p3+I/vr3xyK+y40xtq4SvP+encCFPdO7L8B);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-121" vertex="1">
+                    <mxGeometry x="5" y="2" width="4" height="17" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-124" style="vsdxID=1294;rotation=45;fillColor=#1490df;gradientColor=none;shape=stencil(vVPLcsMgDPwajtbwMCY+p+l/MA22mVLjkWnj/n1xcSbGbdyecpNWu4hFiIjj2OnBEE7HgP7VXOw5dEQ8Ec5t3xm0IUZEnIg4Nh5Ni/69P6d80DNzjt78x3zClHSVAqFmFaefCeERkd/IcxI4268ENQfG9gUaX2IVF4GCQ534eBXAgSdkoTBKsxMFBbZcair0ZMcCfdDB+j7VF7bT2Joidisap9usNF6MGVYwu29o2/ya/0pWEni1R8+9MwlqY15CVWbmZQ1lPoG6BFE9yv7P9rfXvzPPv8a596ce4OgfXzoGt4VorHNpn9b17QJFKC2fOH0B);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-121" vertex="1">
+                    <mxGeometry x="1" y="-5" width="4" height="12" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-125" style="vsdxID=1295;rotation=45;fillColor=#50e6ff;gradientColor=none;shape=stencil(vVPLbsMgEPwajkY86hbOefwHarCNSo21Jo3994Wu25i0UdRKzW2Z2dnRrFgiN2NnBksEGyOEF3tyh9gRuSVCuL6z4GKqiNwRuWkC2BbCsT/gezC5M1ev4S1PmFCnGeUqqwSbEXlQlNcfyB4F3vVrweNNgYHnxMIikFQJ7If5E9FPiCwtnLFiYi0oXzRTZSY3VhCiiS70yC/d3kBrq+RWNd60BTWerB1WML8e6NJcK8rE9Tical7GSYgq4uQJupj55fH/cXTa3Y/ef07z7YecN3SPPL/+oLcFqTjfQ+O8x3Na85f3kyC8Pbl7Bw==);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-121" vertex="1">
+                    <mxGeometry x="5" y="-9" width="16" height="17" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-126" style="vsdxID=1296;rotation=135;fillColor=#1490df;gradientColor=none;shape=stencil(vVPRbsMgDPwaHmMBbpPw3LX/gVqSoLEQObRN/35kNF2yLZq0SX0zd2cfhzDDXd/ozjDJ+0D+1VztKTQMX5iUtm0M2RArhnuGu8qTqcmf21M6d3pUjtWbv4wThtSnNsBx7JL8lhBZAG4/kENqcLadNQjO/yNXBYhyLtd0jCxNclBJTtN4KGVCpguXIBYTHw5DpgfbZ+SDDta3ib1zTlNtsuiVVU7XC6q/GtPNYLEeRkng+Y/mfw3DQeQr7/OMPN/sUYJS64kQSrGMtIV8s4yEoIqVH/KMSL//51h8bkNlnUvLNOe/bk+E0ubh/h0=);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-121" vertex="1">
+                    <mxGeometry x="14" y="-7" width="16" height="12" as="geometry"/>
+                </mxCell>
+                <UserObject label="" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-127">
+                    <mxCell style="vsdxID=1297;fillColor=none;gradientColor=none;strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="1" vertex="1">
+                        <mxGeometry x="385" y="313" width="19" height="17" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-128" style="vsdxID=1298;fillColor=#7a7a7a;gradientColor=none;shape=stencil(nZBRDoQgDERP03+WHsHFe5iISyOCQdT19kIaIxq//Jtp3zTpAFaTaUYNUkwx+F6v1EYD+AUpyRkdKCYFqACrzgf9C352LfuxyWRWg1/yhT/nRE5IsZWuZtCSK8CPeI0e/hF+jV7AJM4PO7KWCyr390bSiNtEtQM=);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-127" vertex="1">
+                    <mxGeometry x="8" y="1" width="1" height="7" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-129" style="vsdxID=1299;fillColor=#1490df;gradientColor=none;shape=stencil(lVJRDoIwDD3NPjGDgeg34j0WGbA4GSlT5u3dLIpICOGv7etr+9oSlnU1bwWJaGdAX0UvC1MTdiJRJJtagDTOIiwnLCs1iAr0vSnQb7nP9NZNP3wFi7yQUs+J6BP95LBLw3fkjOkcLg4F+4WTBAkwMvbI+NSMw118nFQdetiAW9kFoA03UjcTTHGoROC6BaXi1TAcQl0vRDsLD/Mp2Yj11otiwpmYJJ2IWV7QZjl0s5zV6zhjvGwplcLH+MX/P8GF8ItY/gI=);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-127" vertex="1">
+                    <mxGeometry x="8" width="2" height="2" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-130" style="vsdxID=1300;fillColor=#5ea0ef;gradientColor=#127fd9;shape=stencil(tVXRcsIgEPyaPOYGuEDg2dr/YCoq0zRxSFrTvy8pzsQTo1OnvpFjuduFnU2Bq35vD64QrB9C9+6OfjPsC3wphPDt3gU/xFWB6wJX2y64Xeg+2036PtgJOa0+uq+pw5jOKQTFp1OCfacK+/16TeDGt2dglHADa8Nb3AkzVtYJHE7oyoDRqXQCCQPSkI7GgDgdG0s7+r4M3WAH37XnE1ljw86VcWK5beyObPVH5w5Z+TpHDYJTjjLeR8bRVISjZqDMv3LkyxyFgEpRjshBKsIxexiuAfXzKFJb5B6axy9pkiLTpCqiKe+qI0Y9Jor/WZSUUJuF8VdF8RoYUlECwSARJSsQ1O989tvT/c4ViAsvxafQ9N6jcET6mow9j2Fupfrq8MWQ0fdCJu/JgD2YMQs+uqPoRmjGxRzNW980KdnP9y+jPJbSbwDXPw==);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-127" vertex="1">
+                    <mxGeometry x="4" y="9" width="6" height="4" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-131" style="vsdxID=1301;fillColor=#5ea0ef;gradientColor=#127fd9;shape=stencil(vVXRcsIgEPyaPOaG40iAZ2v/g6moTNPEIbHavy8psUoS7UxHfSN3x94usLmMFu3W7GzGWdv55t0e3KrbZvSSce7qrfWuC6uMlhkt1o23G9/s61X83pm+sl99NJ89wjHuKzUo3e/i7CtGGEj6CbzGeuPfQtIP9QJBY6z3w4ZCgh4ghiLJgDABVUCnktwcXZv7pjOda+qhZ8xVxm9sHhrm68psklR7sHZ3EcbrFEkCFiOKCAITikF3wROKqIHoWRw5B8VTjoRQyJSjAJ7ejUIo5eM4Vq6+eBpU/B7IpP01UXqiqVSJpikoqoeee6pJEHB1pf2sJiwnF8XPGCdUMTbR3TWxmxTF6L2Hm5BlSpFAFqnPH8dv+o7UTOt585aAYmReBiw17xQR2dPkBFeSmG3+f0Hhb6RTTHZvo99S9OcMCIvzAFm7qorz5zI/HjghFIcVLb8B);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-127" vertex="1">
+                    <mxGeometry x="7" y="11" width="6" height="4" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-132" style="vsdxID=1302;fillColor=#50e6ff;gradientColor=none;shape=stencil(vVPLcoQgEPwajk7xUITzZvMfVBaVihELSVb/PhBMVnZLc9vb2D09U83YiJ2mTo0aUTx5Z9/11Vx8h9gLotQMnXbGhwqxM2KnxjrdOvs5XNL3qGJnrD7sV5wwJ50UwGlUUbysCIGq/EFek6A3w1ZAgJW5QEBVbwXKvQXWrYISJEv9bvlF6nXC2iJKoGJnJp4LNZupcNYrb+yQeJy4XrlWF2Ff0fSqzajpqvW4gcm+JQoyfwKKoeL7jgjO/UjgJPPzMJCDlM9yQzDQOtuOD655e+fl7xb88Jqivr8mF5n7x5nxn3mW/YPte/3/BSAUt/g0pu9T+rb8fdwClKLKzt8=);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-127" vertex="1">
+                    <mxGeometry y="11" width="5" height="6" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-133" style="vsdxID=1303;fillColor=#1490df;gradientColor=none;shape=stencil(vVPLcsMgDPwajtYIgR+c0/Q/mAbbTF3jwaRx/764eKYmHae33MTuIrFCYuI093oyjHAO3r2bm72EnokXRmTH3ngbYsTEmYlT67zpvLuOl3Se9Kpcow/3uWZY0j2FIMr1FuFXQjhI/gO8Jv1gx72+gZIyvQKSe732b5H0m74ETNnQb3oJTQIOM/IKcHvTUujFzoV3QQfrxsRj4gbtO1PEckU76C6j5psx0w5+YIhz4DIvj3gsJ1C5WhEQHfvnCFjnDVBQlVkH/uSsY0vUsxrQCCD1cAJyRxLUnSEJdZV/6fFQPcHQ/yMdg999aO0wpHXa8/f7E6G0e+L8DQ==);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-127" vertex="1">
+                    <mxGeometry y="6" width="5" height="6" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-134" style="vsdxID=1304;fillColor=#50e6ff;gradientColor=none;shape=stencil(vVTLcoMwDPwaH9EYG/w4p+l/eBoDnrqYMU6T/H1NnbYYBtJTbmJ3JVk7Eogexk4NGhE8Bu/e9cWcQofoCyLE9J32JsQI0SOih8Z53Xp37k/pe1CTcoo+3OdU4ZrySqjElETwLQGyBCq/kdekV/4tsv6uryCR2N9+AE4S8luR8qyiiBJ6lxTqasbCu6CCcX3iceKs8q0uYreisarNqPGi9TCDy/n7rOn1v7pv6BfzP9ALCbzKEvC2WHLAefUI8G1zJciFuxJYmbm7LkkwsPpp9tbAZL4vAmqxty9ivTD5SAL4qiQTz5pop/uGnomVAXLHsYcHFoO/62yMtem45/zymiOU/gT0+AU=);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-127" vertex="1">
+                    <mxGeometry x="13" y="11" width="6" height="6" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-135" style="vsdxID=1305;fillColor=#1490df;gradientColor=none;shape=stencil(vZPLcsMgDEW/hqU1PGIb1mn6H0yDbabUeGSax98XF2dqkiHdZSd0rwQHEBH7edCTIZzOAf2nOdtjGIh4I5zbcTBoQ4yIOBCx7zyaHv33eEzrSS/OJfryp6XDJdWxBppmqeL0umZAyN/Ee/I7O278qgWW2VsJTb31a/yIKt76U6A8FeBaoWDdsNRScWA3S6Uvdq7QBx2sH5NOk+Y09qaK21Wd030mzWdjpk2alYGkBJXzU1p2M9iJ3F2DkmX8GpjI6XegeIb/0FIBa19FH98iv/t4mmc0lN3TyBym/J1eQPP/Z47B3yR01rk0SFv9fnJiKk2dOPwA);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-127" vertex="1">
+                    <mxGeometry x="13" y="7" width="5" height="6" as="geometry"/>
+                </mxCell>
+                <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:8.47px;font-family:Calibri;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;&lt;b&gt;pe-cus-&lt;/b&gt;&lt;/font&gt;&lt;font style=&quot;font-size:8.47px;font-family:Calibri;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;&lt;b&gt;sasgnc1zpii01dusbamcoe01-fs-01&lt;/b&gt;&lt;/font&gt;&lt;font style=&quot;font-size:8.47px;font-family:Themed;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;&lt;b&gt;&lt;br/&gt;&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-136">
+                    <mxCell style="verticalAlign=top;align=center;overflow=width;vsdxID=1306;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=none;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="1" vertex="1">
+                        <mxGeometry x="338" y="328" width="113" height="33" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <UserObject label="" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-137">
+                    <mxCell style="vsdxID=1307;edgeStyle=none;startArrow=none;endArrow=classic;startSize=5;endSize=2;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;" parent="1" edge="1">
+                        <mxGeometry relative="1" as="geometry">
+                            <Array as="points"/>
+                            <mxPoint x="546" y="242" as="sourcePoint"/>
+                            <mxPoint x="426" y="210" as="targetPoint"/>
+                        </mxGeometry>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-138" value="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:8.47px;font-family:Calibri;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;HTTPS: 443&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" style="text;vsdxID=1307;edgeStyle=none;startArrow=none;endArrow=classic;startSize=5;endSize=2;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;align=center;fillColor=none;strokeColor=none;gradientColor=none;whiteSpace=wrap;;html=1;;rotation=29.573562836470842" parent="WWnUsWD_ju90Q3kVEC6I-137" vertex="1">
+                    <mxGeometry width="124.76" relative="1" as="geometry">
+                        <mxPoint x="59.62" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;p style=&quot;text-align:right;margin-left:0;margin-right:0;margin-top:0px;margin-bottom:0px;text-indent:0;vertical-align:bottom;direction:ltr;&quot;&gt;&lt;font style=&quot;font-size:8.47px;font-family:Calibri;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;&lt;b&gt;sasgnc1zpii01dusbamcoe01&lt;/b&gt;&lt;/font&gt;&lt;font style=&quot;font-size:8.47px;font-family:Themed;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;&lt;b&gt;&lt;br/&gt;&lt;/b&gt;&lt;/font&gt;&lt;/p&gt;&lt;/div&gt;" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-139">
+                    <mxCell style="verticalAlign=bottom;align=right;overflow=width;vsdxID=1308;fillColor=#ffffff;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=#bddafb;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="1" vertex="1">
+                        <mxGeometry x="515" y="306" width="123" height="84" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <UserObject label="" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-140">
+                    <mxCell style="vsdxID=1309;fillColor=none;gradientColor=none;strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="1" vertex="1">
+                        <mxGeometry x="614" y="303" width="23" height="21" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-141" style="vsdxID=1310;fillColor=#B3B3B3;gradientColor=#E6E6E6;shape=stencil(vVPbEoIgEP0aHmUQ1OrZ7D+YRGUicRZK+/swzLTLQ5fpbTnn7B52WRBLTcUbgSgxFvROtDK3FWJrRKmsKwHSugixDLG00CBK0Ic69+eG98o+2utjX6HzeRQvkz6JkpMHWILj+IJsvF7JeqIPCflGvkpwNFVz2DoSBjXDdLgMXMvjAejG/EU0qzg6dAHvpAlAW26lrj07cIpDKQJnFhSKlzPKtEI0Ezh83UyCw/Cp94fNPMx+nM4fmnn34X+vd8FtKwuplF/qKX+/xQ7yP4BlZw==);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-140" vertex="1">
+                    <mxGeometry width="23" height="21" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-142" style="vsdxID=1311;fillColor=#37c2b1;gradientColor=none;shape=stencil(vZLbDsIgDIafhsuRQXfy2sN7EGUbEcfSoc63lwnGzcO8MPGutN/fpuUnsOxq0UrC486i2cuz2tmawIpwrppaorIuIrAmsCwNygrNsdn5dysGcogO5jR06L0uo4wNIh5ffAJymhS3zMbzWjUjfpHRPJkXCNy6KgYBUJ55HoNgQYvQISAsjicdk5wCD0QketVFaKywyjS+HmgtsJKRmxaVWlSTUneWsh2l2eeFnoff329hTovsB9otxtLZU6Uvp4LJqWa+6w+3+m4WFzycViqtvVHH9WdnupR3Nayv);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-140" vertex="1">
+                    <mxGeometry width="23" height="7" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-143" style="vsdxID=1312;fillColor=#FFFFFF;gradientColor=none;shape=stencil(xVRLDoIwED1Nl5DSJgprxHs0UqCxUjJUwdtbLEqBdINRd/N5nZc3nyKathVrOCK41aDOvBO5rhA9IEJEXXEQ2liIZoimhQJegrrWufUbNiAH66JuQ4XeviMhJsMjgu82gJ/e0WKlqB1ssg+T2A9mcDIZmAonFgsjOKJhMnKNmAjjWTkXEbBetAEozbRQtUuHJYOSB4YuKCQrZ6m247xxwpFfzZI83oU4/kzPukFvku/rWU3yxb1Zjq8/PxDj24vNWjx7/o+5zKZijOk0CyGlvWw3vzxlE7LfAM0e);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-140" vertex="1">
+                    <mxGeometry x="3" y="9" width="17" height="2" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-144" style="vsdxID=1313;fillColor=#37c2b1;gradientColor=none;shape=stencil(xVTLDsIgEPwajiU8rLZnrf9BlLZELM0WX38vSNVS04Mm6m3ZHXYyOyyIL7tatBIx0lkwO3lSW1sjvkKMqaaWoKyLEC8QX5YGZAXm0GzDuRUe6aO9OfoO53CPYcL8JUYuIUFup3XAatUMsPkC59k0WMDGVeDZOA9Y6MGU42wWUj2GEhK184i0RyTirLoEjBVWmWZIR7SASiaOLim1qKJSd5KyHaTptJoxeTbHNH1XTxrpeR3Qg+T7el6cvHN/bM/UfH4gZvQu5nhG39USWzPxzv/hS+SKC56rWSqtw2YP6+NVdqnwDfDiCg==);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-140" vertex="1">
+                    <mxGeometry x="3" y="13" width="17" height="2" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-145" style="vsdxID=1314;fillColor=#258277;gradientColor=none;shape=stencil(xVTLDsIgEPwajm0oWG3PWv+DKG2JWJoFrf69INU+DAdN1NuyO+xkdlgQXeuatRwRrA2oA+/E3tSIbhAhoqk5CGMjRAtE16UCXoE6NXt/bplDuuiozq7Dxd8jMSbuEsFXn8D309ZjpWhG2HwV51kYzGBnKzA0zj0WenBC42zhUz0mwXjSziHSHhGxi9ARKMOMUM2YDksGFY8sXVRKVk1KuuO8HaWTsJo5ebaMk/RdPelEz+uAniTf1/Pi5IP7Y3tC8/mBmNC7+NiawDv/hy8TV2wwrGYppPSbPa7PV9mm/DdAixs=);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-140" vertex="1">
+                    <mxGeometry x="3" y="17" width="17" height="2" as="geometry"/>
+                </mxCell>
+                <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:8.47px;font-family:Calibri;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;&lt;b&gt;saf-cus-usbamcoe-dev-app-01&lt;br/&gt;&lt;/b&gt;&lt;/font&gt;&lt;font style=&quot;font-size:8.47px;font-family:Themed;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;Azure Files&lt;/font&gt;&lt;font style=&quot;font-size:8.47px;font-family:Themed;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;&lt;b&gt;&lt;br/&gt;&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-146">
+                    <mxCell style="verticalAlign=top;align=center;overflow=width;vsdxID=1315;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=none;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="1" vertex="1">
+                        <mxGeometry x="515" y="333" width="123" height="29" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <UserObject label="" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-147">
+                    <mxCell style="vsdxID=1316;fillColor=none;gradientColor=none;strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="1" vertex="1">
+                        <mxGeometry x="565" y="321" width="18" height="16" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-148" style="vsdxID=1317;fillColor=none;gradientColor=none;strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-147" vertex="1">
+                    <mxGeometry width="18" height="16" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-149" style="vsdxID=1318;fillColor=#32bedd;gradientColor=#32d4f5;shape=stencil(vVJdE4IgEPw1PMooqNVz2f9gEpWJxDko7d+HYYp9TFPN9HbsLnvcsYiudcUajkioDag9b0VuKkQ3iBBRVxyEsRWiGaLrQgEvQR3r3J0b1iv76qBOvUPn7lEckf4SCc8DQHGaXJGt00tRe/ooDH+Rr1IcE1/OYGdZGF9DYqeHmz9Olg7pRodFOvMce3QB64QOQBlmhKodO3CSQckD2y0oJCtnlG45bzw4ej1OimnytPe30zysf1rQH8b59PPf620xJa0QUrqg+vx9Mi3kUk2zCw==);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-148" vertex="1">
+                    <mxGeometry width="18" height="16" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-150" style="vsdxID=1319;fillColor=#0078d4;gradientColor=none;shape=stencil(vVLbDoIwDP2aPbKMFTE+e/mPRQcsTkbKFPx7N4sRjJcYE9/ac1nT7jBYtpVqNJOi9ej2ujM7XzFYMSlNXWk0PlQM1gyWhUNdojvWO+obFZWxOrhTfKEnX85hHk1SnAnIUg6LK7IhvTX1SL/I+Tx/b1C4DSwOBuAyIz0OhlTwHAjqb4iYPDmTXMhBkajetAk6r7xxNfGD2iosdRLGJYVV5YRqO62bEZy+3uhx+K1/Kgaewg/quFj27a1mk1u9+bA/HOtzXEJxz1phrKWojvnHbAaIcg3rCw==);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-148" vertex="1">
+                    <mxGeometry width="18" height="5" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-151" style="vsdxID=1320;fillColor=#5ea0ef;gradientColor=none;shape=stencil(xVTLdoMgEP0alnIGhoiu0/Q/OA0qp1Y8aJvk74MhaUUTN7bpbrx3HlwGL8FtV6lWEw5d7+y7Pph9XxF8IZybptLO9D4iuCO4LazTpbOfzT58t2rIHKIP+zV0OIa6XNJUDlUcTgFhjDJ2QV5DQW2aUcFGUNgsFyj35ll3LeAUech3pxuSiYDcenIqJz2BpnjNSdTRdImzveqNbQIPgauVK3Xi5yVFrcqI6g5atyN4QZIAyuPxQEW2qEjMFMlIEWY0n7T8VTXwWI0/Hd6Z/EgJzpSkkRKIeo3oPxcST/YPlaWrXtnsYhg8bSl3fjNYt5fvw8/u5wlypsMZ0lyukrPkQ/+zn6mr+eDHRAtT18GDx/zUdD0UDBt3Zw==);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-148" vertex="1">
+                    <mxGeometry x="4" y="6" width="10" height="8" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-152" style="vsdxID=1321;fillColor=#FFFFFF;gradientColor=none;shape=stencil(vVPLDoMgEPwajhqFNtqztf9BKiopFbPQav++WEh90KaJTbwtu7PMzsIgkqmatgzhSGmQF9bxQteIHBHGvKkZcG0iRHJEslICq0DemsKeWzogh+gq78MNve2Lhg4cPewpScM0fWVOFkzhbKrgwLsQE4sH14DjMMY25WEcJI4cRx/QnqsApKaay2bGLyhULDBsQSloNSupjrHWS7v5BG8mYg77MEk+kq+W857e29AGepbk43ir9fgr2ux1vJ/x59N8280GUn64xgSj30ouhLXrtL70p0lZb5P8CQ==);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-148" vertex="1">
+                    <mxGeometry x="5" y="7" width="2" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-153" style="vsdxID=1322;fillColor=#0078d4;gradientColor=none;shape=stencil(vVPbDoMgDP0aHlmY6LJ35/6DTFQyBqayqX8/GC5eiFkyE996OaU9LQfRtKlYzVFEGgP6zluRmwrRC4oioSoOwlgL0QzRtNDAS9BPlXu/Zg7prId+uRc6X0dcRUR6752TQ3L6RK4ezOBmszCAj/Ehjn0B9EEoBH0xZOjSYdaJBoM2zAitZhNIBiXHth8uJCtnqablvA7Cw4RSqAmdkcCy+QZCZG1JOxBaNh/H+59QuKTd7hN+jq3XWVvPDmR+aMcao+oKIaUX7TS/VKkNeYXT7A0=);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-148" vertex="1">
+                    <mxGeometry x="5" y="7" as="geometry"/>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-154" style="vsdxID=1323;fillColor=#FFFFFF;gradientColor=none;fillOpacity=90;strokeOpacity=90;shape=stencil(xZTBcoMgEIafhqM7wMao5zR9D6ZBZWrFQdukb18sxgjUHJw2vQH7s/9+7LAED30tOkk47QejX+VZnYaa4BPhXLW1NGqwK4JHgodSG1kZ/d6e3L4To3JcvemPMcPF3Ssy2GfjLU4/3Qn93j07caPahXhXQIbrYmFebMRMYg64c1oziRH4dPuaLwcamEORTpJEXFSfGD2IQel2aUcbYSqZWLukbETlhfqzlF10/DMNBfTdGYM0vUuEERHziDCHjPk5OfwuEVsnuhUYmm/loX66dKb7+/b41sUe8rskPCLxQOKnofRRJPEfu5pvbctcfPg6D6AJvefitsKsjaB/6Ywntovb3CxV07ixu4yHc9YeuRmNxy8=);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" parent="WWnUsWD_ju90Q3kVEC6I-148" vertex="1">
+                    <mxGeometry x="4" y="7" width="10" height="7" as="geometry"/>
+                </mxCell>
+                <UserObject label="" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-155">
+                    <mxCell style="vsdxID=1324;edgeStyle=none;startArrow=none;endArrow=classic;startSize=5;endSize=2;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;" parent="1" edge="1">
+                        <mxGeometry relative="1" as="geometry">
+                            <Array as="points"/>
+                            <mxPoint x="265" y="242" as="sourcePoint"/>
+                            <mxPoint x="394" y="315" as="targetPoint"/>
+                        </mxGeometry>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-156" value="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:8.47px;font-family:Calibri;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;TCP: 445 (Direct Files Access)&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" style="text;vsdxID=1324;edgeStyle=none;startArrow=none;endArrow=classic;startSize=5;endSize=2;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;align=center;overflow=width;fillColor=none;strokeColor=none;gradientColor=none;whiteSpace=wrap;;html=1;;rotation=29.70761459532679" parent="WWnUsWD_ju90Q3kVEC6I-155" vertex="1">
+                    <mxGeometry width="147.62" height="1" relative="1" as="geometry">
+                        <mxPoint x="-64.81" y="-1.5" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <UserObject label="" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-157">
+                    <mxCell style="vsdxID=1325;edgeStyle=none;dashed=1;dashPattern=4.00 2.00;startArrow=classic;endArrow=none;startSize=2;endSize=2;strokeColor=#0070c0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;" parent="1" edge="1">
+                        <mxGeometry relative="1" as="geometry">
+                            <Array as="points"/>
+                            <mxPoint x="558" y="325" as="sourcePoint"/>
+                            <mxPoint x="404" y="325" as="targetPoint"/>
+                        </mxGeometry>
+                    </mxCell>
+                </UserObject>
+                <UserObject label="" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-158">
+                    <mxCell style="vsdxID=1344;edgeStyle=none;dashed=1;dashPattern=2.00 2.00;startArrow=none;endArrow=classic;startSize=2;endSize=2;strokeColor=#609227;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;" parent="1" edge="1">
+                        <mxGeometry relative="1" as="geometry">
+                            <Array as="points"/>
+                            <mxPoint x="305" y="251" as="sourcePoint"/>
+                            <mxPoint x="386" y="251" as="targetPoint"/>
+                        </mxGeometry>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-159" value="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;/div&gt;" style="text;vsdxID=1344;edgeStyle=none;dashed=1;dashPattern=2.00 2.00;startArrow=none;endArrow=classic;startSize=2;endSize=2;strokeColor=none;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;align=center;fillColor=none;gradientColor=none;whiteSpace=wrap;rotation=89.95;;html=1;" parent="WWnUsWD_ju90Q3kVEC6I-158" vertex="1">
+                    <mxGeometry width="81.17" relative="1" as="geometry">
+                        <mxPoint x="-41.585" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-160" value="" style="vsdxID=1162;edgeStyle=none;startArrow=none;endArrow=classic;startSize=5;endSize=2;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;" parent="1" target="WWnUsWD_ju90Q3kVEC6I-162" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points"/>
+                        <mxPoint x="204" y="106" as="sourcePoint"/>
+                        <mxPoint x="204" y="230" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="WWnUsWD_ju90Q3kVEC6I-161" value="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;p style=&quot;text-align:center;margin-left:0;margin-right:0;margin-top:0px;margin-bottom:0px;text-indent:0;vertical-align:middle;direction:ltr;&quot;&gt;&lt;font style=&quot;font-size:8.47px;font-family:Calibri;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;TCP: 7520&lt;br/&gt;&lt;/font&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin-left:0;margin-right:0;margin-top:0px;margin-bottom:0px;text-indent:0;vertical-align:middle;direction:ltr;&quot;&gt;&lt;font style=&quot;font-size:8.47px;font-family:Calibri;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;TCP: &lt;/font&gt;&lt;font style=&quot;font-size:8.47px;font-family:Themed;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;7229 &lt;/font&gt;&lt;font style=&quot;font-size:8.47px;font-family:Themed;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;&lt;br/&gt;&lt;/font&gt;&lt;/p&gt;&lt;/div&gt;" style="text;vsdxID=1162;edgeStyle=none;startArrow=none;endArrow=classic;startSize=5;endSize=2;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;align=center;fillColor=none;strokeColor=none;gradientColor=none;whiteSpace=wrap;;html=1;;rotation=270.05" parent="WWnUsWD_ju90Q3kVEC6I-160" vertex="1">
+                    <mxGeometry width="123.74" height="20" relative="1" as="geometry">
+                        <mxPoint x="-49" y="59" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <UserObject label="" tags="Background" id="WWnUsWD_ju90Q3kVEC6I-162">
+                    <mxCell style="vsdxID=1155;fillColor=none;gradientColor=none;strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;image=img/lib/azure2/networking/Load_Balancers.svg;" parent="1" vertex="1">
+                        <mxGeometry x="182" y="82" width="26" height="26" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

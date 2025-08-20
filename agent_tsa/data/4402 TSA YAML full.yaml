@@ -1,0 +1,144 @@
+application:
+  applicationName: usbamcoe
+  carName: USBAM Code of Ethics
+  carId: '4402'
+  drTier: '4'
+  migrationPatterns:
+    - Azure SQL Database - Instance
+    - Azure VM - Windows Server 2022 Datacenter
+    - USB Key Management
+    - Azure Files
+    - Azure Load Balancer
+    - Azure Private Endpoint
+  devSubscriptions:
+    - appspii-dev-002
+  itSubscriptions:
+    - appspii-it-002
+  uatSubscriptions:
+    - appspii-uat-002
+  prodSubscriptions:
+    - appspii-prod-002
+architectures:
+  - environments:
+      - dev
+      - it
+    hierarchy:
+      subscriptions:
+        - name: appspii-dev-002
+          vnets:
+            - name: vnet-cus-appspii-dev-002
+              subnets:
+                - name: sn-cus-usbamcoe-dev-001
+                - name: sn-cus-privatelinks-dev-001
+          resourceGroups: rg-cus-usbamcoe-dev-001
+    resources:
+      - type: Load Balancer
+        sku: Basic
+        container: rg-cus-usbamcoe-dev-001
+        publicIP: 'false'
+        name: ilb-cus-usbamcoe-dev-01
+      - type: Load Balancer
+        sku: Basic
+        container: rg-cus-usbamcoe-dev-001
+        name: ilb-cus-usbamcoe-dev-02
+        publicIP: 'false'
+      - type: Virtual Machine
+        container: sn-cus-usbamcoe-dev-001
+        name: vm-cus-usbamcoe-dev-01
+        qty: '1'
+        os: Windows Server 2022
+        sku: Standard_D4as_v5
+        extensions:
+          - IIS
+        osDiskTier: S1
+        label: Web Server
+        dataDiskTier: S2
+      - type: Virtual Machine
+        container: sn-cus-usbamcoe-dev-001
+        name: vm-cus-usbamcoe-dev-02
+        qty: '1'
+        os: Windows Server 2022
+        sku: Standard_D4as_v5
+        label: App Server
+      - type: Private Endpoint
+        container: sn-cus-privatelinks-dev-001
+        name: pe-cus-usbamcoe-dev-01
+      - type: Private Endpoint
+        container: sn-cus-privatelinks-dev-001
+        name: pe-cus-usbamcoe-dev-02
+      - type: Private Endpoint
+        container: sn-cus-privatelinks-dev-001
+        name: pe-cus-usbamcoe-dev-03
+      - type: Key Vault
+        container: rg-cus-usbamcoe-dev-001
+        name: kv-cus-usbamcoe-dev-01
+      - type: SQL Database
+        container: rg-cus-usbamcoe-dev-001
+        name: sqldb-cus-usbamcoe-dev-01
+        serviceTier: General Purpose
+        storageSize: 32 GB
+        productName: SQL Database General Purpose - Serverless - Compute Gen5
+        skuName: 2 vCore
+        meterName: 2 vCore - Free
+        unitOfMeasure: 1 Hour
+      - type: Storage Account
+        performanceTier: Standard
+        redundancy: ZRS
+        accessTier: Hot
+        accountKind: StorageV2
+        instanceNumber: 1
+        container: rg-cus-usbamcoe-dev-001
+        name: sas-cus-usbamcoe-dev-01
+      - type: Azure Files
+        container: sas-cus-usbamcoe-dev-01
+        name: saf-cus-usbamcoe-dev-01
+        provisionedThroughput: 100 MB/s
+        redundancy: ZRS
+        quota: 100 MB
+        accessProtocol: SMB
+        label: Azure Files
+    connections:
+      - from: ilb-cus-usbamcoe-dev-01
+        to: vm-cus-usbamcoe-dev-01
+        style: Azure Internal
+        label: 'HTTP: 443'
+      - from: ilb-cus-usbamcoe-dev-02
+        to: vm-cus-usbamcoe-dev-01
+        style: Azure Internal
+        label: 'TCP: 7520  TCP:7229'
+      - from: vm-cus-usbamcoe-dev-01
+        to: vm-cus-usbamcoe-dev-02
+        style: Azure Internal
+        label: 'TCP: 443'
+      - from: vm-cus-usbamcoe-dev-01
+        to: pe-cus-usbamcoe-dev-01
+        style: Azure Internal
+        label: ''
+      - from: vm-cus-usbamcoe-dev-02
+        to: pe-cus-usbamcoe-dev-01
+        style: Azure Internal
+        label: ''
+      - from: vm-cus-usbamcoe-dev-02
+        to: pe-cus-usbamcoe-dev-02
+        style: Azure Internal
+        label: ''
+      - from: vm-cus-usbamcoe-dev-02
+        to: pe-cus-usbamcoe-dev-03
+        style: Azure Internal
+        label: ''
+      - from: pe-cus-usbamcoe-dev-01
+        to: kv-cus-usbamcoe-dev-01
+        style: Private Link
+        label: ''
+      - from: pe-cus-usbamcoe-dev-02
+        to: sqldb-cus-usbamcoe-dev-01
+        style: Private Link
+        label: ''
+      - from: pe-cus-usbamcoe-dev-03
+        to: saf-cus-usbamcoe-dev-01
+        style: Private Link
+        label: ''
+      - from: sqldb-cus-usbamcoe-dev-01
+        to: pe-cus-usbamcoe-dev-01
+        style: Azure Internal
+        label: ''
